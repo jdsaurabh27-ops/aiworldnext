@@ -1,10 +1,10 @@
 
-name: AIWorldNext Weekly Content Update
+name: AIWorldNext Content Update
 
 on:
   schedule:
-    # Every Monday at 03:30 UTC = 09:00 IST
-    - cron: "30 3 * * 1"
+    # Every 6 hours: 03:00, 09:00, 15:00 and 21:00 IST
+    - cron: "30 3,9,15,21 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -46,6 +46,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No content changes to publish."
           else
-            git commit -m "chore: weekly AI content update"
+            git commit -m "chore: automated AI content update"
             git push
           fi
