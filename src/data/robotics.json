@@ -1,6 +1,17 @@
 [
   {
-    "id": 5,
+    "id": 2,
+    "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+    "description": "On 5 November, 10 teams descended upon a 52-acre mock town in College Station, Texas called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans",
+    "date": "2026-11-25",
+    "image": "https://spectrum.ieee.org/media-library/a-helmeted-woman-calling-out-to-a-quadruped-robot-during-a-simulated-field-disaster.jpg?id=68752154&width=1200&height=600&coordinates=0%2C339%2C0%2C141",
+    "link": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+    "category": "Robotics",
+    "imageKind": "source",
+    "imageSource": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots"
+  },
+  {
+    "id": 3,
     "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-11-20",
@@ -11,7 +22,7 @@
     "imageSource": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor"
   },
   {
-    "id": 3,
+    "id": 1,
     "title": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities",
     "description": "Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents. At the plenary sessions, Deepu Talla,",
     "date": "2026-11-16",
@@ -22,7 +33,7 @@
     "imageSource": "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/"
   },
   {
-    "id": 6,
+    "id": 4,
     "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
     "description": "I am practicing brain surgery on a patient lying 6 meters away, out of my sight and reach. I press a foot pedal, activating the controller in my hand, and carefully steer a thin flexible",
     "date": "2026-11-16",
@@ -33,7 +44,7 @@
     "imageSource": "https://spectrum.ieee.org/telesurgery-stroke"
   },
   {
-    "id": 7,
+    "id": 5,
     "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
     "description": "This article is brought to you by VicOne . VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem.",
     "date": "2026-11-16",
@@ -44,7 +55,7 @@
     "imageSource": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security"
   },
   {
-    "id": 8,
+    "id": 6,
     "title": "Why Skydio Built a Lopsided Drone",
     "description": "Skydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made , this is a company that makes very cool",
     "date": "2026-11-15",
@@ -55,7 +66,7 @@
     "imageSource": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone"
   },
   {
-    "id": 9,
+    "id": 7,
     "title": "Video Friday: NASA PROMISEs a New Moon Rover",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-11-13",
@@ -66,29 +77,7 @@
     "imageSource": "https://spectrum.ieee.org/video-friday-moon-rover-promise"
   },
   {
-    "id": 4,
-    "title": "AI Helps Recyclers Turn Mixed Waste Into Reusable Material",
-    "description": "Vision AI and robotics pick what’s worth recovering out of conveyor belts of used clothing, bottles and mixed recyclables, diverting thousands of tons of materials from landfills.",
-    "date": "2026-11-11",
-    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/recycling-company-grid-1920x1080-1-1680x945.png",
-    "link": "https://blogs.nvidia.com/blog/ai-recycling-startups/",
-    "category": "AI Hardware",
-    "imageKind": "source",
-    "imageSource": "https://blogs.nvidia.com/blog/ai-recycling-startups/"
-  },
-  {
-    "id": 1,
-    "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-    "description": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-    "date": "2026-11-09",
-    "image": "https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w528-h297-n-nu-rw-lo",
-    "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-    "category": "AI Research",
-    "imageKind": "source",
-    "imageSource": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
-  },
-  {
-    "id": 10,
+    "id": 8,
     "title": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
     "description": "Robotics companies are investing heavily in the belief that data will solve the most difficult problems in robotics. Once AI systems have ingested enough data from human demonstrations, the thinking goes, robots will be able",
     "date": "2026-11-09",
@@ -99,7 +88,7 @@
     "imageSource": "https://spectrum.ieee.org/agentic-robotics"
   },
   {
-    "id": 11,
+    "id": 9,
     "title": "Video Friday: Room-Scale Cable-Driven Home Robot Tidies Up",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-11-06",
@@ -110,7 +99,7 @@
     "imageSource": "https://spectrum.ieee.org/video-friday-home-cable-robot"
   },
   {
-    "id": 12,
+    "id": 10,
     "title": "Are Drone Ports the Next Annoying Tech Neighbor?",
     "description": "Rick and Marcia LeCompte loved to watch the Cooper’s hawks that frequented a sweet-gum tree in their yard in Baton Rouge, La. But this October, the hawks were gone. Marcia LeCompte is convinced the birds",
     "date": "2026-11-04",
@@ -121,7 +110,7 @@
     "imageSource": "https://spectrum.ieee.org/drone-delivery-noise"
   },
   {
-    "id": 13,
+    "id": 11,
     "title": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-10-30",
@@ -132,7 +121,7 @@
     "imageSource": "https://spectrum.ieee.org/video-friday-whole-body-manipulation"
   },
   {
-    "id": 14,
+    "id": 12,
     "title": "Your Robot’s Safety Functions Already Work. What If the Input Lies?",
     "description": "This article is brought to you by VicOne . A mobile robot slows for someone in a hallway. A collaborative arm eases its movement as a worker approaches. A humanoid pauses to let a person",
     "date": "2026-10-27",
@@ -143,7 +132,7 @@
     "imageSource": "https://spectrum.ieee.org/ai-robot-safety-cybersecurity-vicone"
   },
   {
-    "id": 15,
+    "id": 13,
     "title": "Video Friday: Quadruped Robot Solves Giant Rubik’s Cube by Itself",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-10-23",
@@ -154,7 +143,7 @@
     "imageSource": "https://spectrum.ieee.org/video-friday-rubiks-cube-robot"
   },
   {
-    "id": 16,
+    "id": 14,
     "title": "The Robot I Didn’t Expect to Build",
     "description": "Agility Robotics , the company I cofounded out of my robotics lab at Oregon State University in 2015, has just launched Digit 5 . It’s designed to be the first humanoid robot that can safely",
     "date": "2026-10-19",
@@ -163,5 +152,16 @@
     "category": "Robotics",
     "imageKind": "source",
     "imageSource": "https://spectrum.ieee.org/agility-robotics-digit-5-redesign"
+  },
+  {
+    "id": 15,
+    "title": "Video Friday: When Two Robots Become One",
+    "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
+    "date": "2026-10-16",
+    "image": "https://spectrum.ieee.org/media-library/image.gif?id=68443843&width=1200&height=600&coordinates=0%2C32%2C0%2C32",
+    "link": "https://spectrum.ieee.org/video-friday-reconfigurable-robots",
+    "category": "Robotics",
+    "imageKind": "source",
+    "imageSource": "https://spectrum.ieee.org/video-friday-reconfigurable-robots"
   }
 ]

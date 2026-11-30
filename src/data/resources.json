@@ -7,7 +7,7 @@
     "link": "https://huggingface.co",
     "category": "Platform",
     "sourceUrl": "https://huggingface.co",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "imageKind": "source",
     "logoIcon": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=128",
     "imageSource": "https://huggingface.co"
@@ -20,7 +20,7 @@
     "link": "https://www.langchain.com",
     "category": "Framework",
     "sourceUrl": "https://www.langchain.com",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "imageKind": "logo",
     "logoIcon": "https://www.google.com/s2/favicons?domain=www.langchain.com&sz=128",
     "imageSource": "https://www.langchain.com"
@@ -33,7 +33,7 @@
     "link": "https://pytorch.org",
     "category": "Framework",
     "sourceUrl": "https://pytorch.org",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "imageKind": "logo",
     "logoIcon": "https://www.google.com/s2/favicons?domain=pytorch.org&sz=128",
     "imageSource": "https://pytorch.org"
@@ -46,7 +46,7 @@
     "link": "https://www.anthropic.com/api",
     "category": "API",
     "sourceUrl": "https://www.anthropic.com/api",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "imageKind": "logo",
     "logoIcon": "https://www.google.com/s2/favicons?domain=www.anthropic.com&sz=128",
     "imageSource": "https://www.anthropic.com/api"
@@ -59,7 +59,7 @@
     "link": "https://paperswithcode.com",
     "category": "Research",
     "sourceUrl": "https://paperswithcode.com",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "imageKind": "source",
     "logoIcon": "https://www.google.com/s2/favicons?domain=paperswithcode.com&sz=128",
     "imageSource": "https://paperswithcode.com"
@@ -72,7 +72,7 @@
     "link": "https://ollama.ai",
     "category": "Tools",
     "sourceUrl": "https://ollama.ai",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "imageKind": "logo",
     "logoIcon": "https://www.google.com/s2/favicons?domain=ollama.ai&sz=128",
     "imageSource": "https://ollama.ai"
@@ -96,7 +96,7 @@
     "link": "https://replicate.com",
     "category": "Platform",
     "sourceUrl": "https://replicate.com",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "imageKind": "logo",
     "imageSource": "https://replicate.com"
   },
@@ -108,7 +108,7 @@
     "link": "https://course.fast.ai",
     "category": "Education",
     "sourceUrl": "https://course.fast.ai",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "imageKind": "source",
     "imageSource": "https://course.fast.ai"
   },
@@ -120,7 +120,7 @@
     "link": "https://www.kaggle.com",
     "category": "Community",
     "sourceUrl": "https://www.kaggle.com",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "imageKind": "logo",
     "logoIcon": "https://www.google.com/s2/favicons?domain=www.kaggle.com&sz=128",
     "imageSource": "https://www.kaggle.com"
@@ -129,11 +129,11 @@
     "id": 11,
     "title": "Pinecone Vector Database",
     "description": "Pinecone is the trusted AI knowledge company. Its AI knowledge platform—Database, Nexus, and Marketplace—powers accurate, fast, cost-effective AI for 10,000+ customers and 1M developers worldwide.",
-    "image": "https://www.pinecone.io/favicon.ico?favicon.16aah0kd0o17q.ico",
+    "image": "https://www.pinecone.io/favicon.ico?favicon.3h22rnse5hgll.ico",
     "link": "https://www.pinecone.io",
     "category": "Infrastructure",
     "sourceUrl": "https://www.pinecone.io",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "imageKind": "logo",
     "imageSource": "https://www.pinecone.io"
   },
@@ -152,11 +152,11 @@
     "id": 13,
     "title": "Andrej Karpathy's AI Course",
     "description": "Share your videos with friends, family, and the world",
-    "image": "https://www.youtube.com/s/desktop/95c3254f/img/favicon.ico",
+    "image": "https://www.youtube.com/s/desktop/c52980d1/img/favicon.ico",
     "link": "https://www.youtube.com/@AndrejKarpathy",
     "category": "Education",
     "sourceUrl": "https://www.youtube.com/@AndrejKarpathy",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "imageKind": "logo",
     "logoIcon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=128",
     "imageSource": "https://www.youtube.com/@AndrejKarpathy"
@@ -164,25 +164,25 @@
   {
     "id": 14,
     "title": "LlamaIndex",
-    "description": "LlamaParse is the world's best agentic OCR for processing complex documents with messy tables, charts, images, and more with human-level accuracy.",
+    "description": "Turn PDFs, spreadsheets, and complex documents into AI-ready context with LlamaParse. Explore document parsing, structured extraction, and open research.",
     "image": "https://www.llamaindex.ai/favicon.ico",
     "link": "https://www.llamaindex.ai",
     "category": "Framework",
     "sourceUrl": "https://www.llamaindex.ai",
-    "checkedAt": "2026-11-23",
+    "checkedAt": "2026-11-30",
     "imageKind": "logo",
     "imageSource": "https://www.llamaindex.ai"
   },
   {
     "id": 15,
     "title": "Modal",
-    "description": "Cloud infrastructure for teams that develop, train, and serve AI applications at scale.",
-    "image": "https://modal.com/assets/social-image-5.jpg",
+    "description": "Cloud infrastructure for teams that train models, build agents, and serve AI applications at scale.",
+    "image": "https://modal.com/assets/favicon.ico",
     "link": "https://modal.com",
     "category": "Infrastructure",
     "sourceUrl": "https://modal.com",
-    "checkedAt": "2026-11-23",
-    "imageKind": "source",
+    "checkedAt": "2026-11-30",
+    "imageKind": "logo",
     "logoIcon": "https://www.google.com/s2/favicons?domain=modal.com&sz=128",
     "imageSource": "https://modal.com"
   }
