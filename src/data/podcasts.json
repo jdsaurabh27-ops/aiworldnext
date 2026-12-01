@@ -3,15 +3,15 @@
     "id": 1,
     "title": "Latent Space: The AI Engineer Podcast",
     "host": "Latent Space",
-    "description": "Latest episode: [AINews] Inside the exploding Coding Data Market. November 27, 2026 — How frontier labs buy training data.",
-    "link": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+    "description": "Latest episode: [AINews] Situational Awareness: 2 years in to \"The Decade Ahead\". November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+    "link": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
     "category": "AI Engineering",
     "image": "https://latent.space/og/228169dfc525ba8bee689d238592e47e35d7483e76d4fa80a3175618a3719786.jpg",
     "sourceUrl": "https://www.latent.space/podcast",
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
     "imageKind": "source",
     "imageSource": "https://www.latent.space/podcast",
-    "latestEpisode": "[AINews] Inside the exploding Coding Data Market"
+    "latestEpisode": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\""
   },
   {
     "id": 2,
@@ -33,7 +33,7 @@
     "category": "Applied AI",
     "image": "https://practicalai.show/brand/social-card.png",
     "sourceUrl": "https://practicalai.show/",
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
     "imageKind": "source",
     "logoIcon": "https://www.google.com/s2/favicons?domain=practicalai.show&sz=128",
     "imageSource": "https://practicalai.show/"
@@ -47,7 +47,7 @@
     "category": "AI Innovation",
     "image": "https://www.nvidia.com/content/dam/en-zz/Solutions/ai-podcast/ai-podcast-og.jpg",
     "sourceUrl": "https://ai-podcast.nvidia.com/",
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
     "imageKind": "source",
     "imageSource": "https://ai-podcast.nvidia.com/"
   }
