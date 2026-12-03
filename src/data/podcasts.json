@@ -3,15 +3,15 @@
     "id": 1,
     "title": "Latent Space: The AI Engineer Podcast",
     "host": "Latent Space",
-    "description": "Latest episode: [AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?. December 1, 2026 — Amazon, the open frontier lab?",
-    "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+    "description": "Latest episode: [AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now.",
+    "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
     "category": "AI Engineering",
     "image": "https://latent.space/og/228169dfc525ba8bee689d238592e47e35d7483e76d4fa80a3175618a3719786.jpg",
     "sourceUrl": "https://www.latent.space/podcast",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "imageKind": "source",
     "imageSource": "https://www.latent.space/podcast",
-    "latestEpisode": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?"
+    "latestEpisode": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now"
   },
   {
     "id": 2,
@@ -33,7 +33,7 @@
     "category": "Applied AI",
     "image": "https://practicalai.show/brand/social-card.png",
     "sourceUrl": "https://practicalai.show/",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "imageKind": "source",
     "logoIcon": "https://www.google.com/s2/favicons?domain=practicalai.show&sz=128",
     "imageSource": "https://practicalai.show/"
@@ -47,7 +47,7 @@
     "category": "AI Innovation",
     "image": "https://www.nvidia.com/content/dam/en-zz/Solutions/ai-podcast/ai-podcast-og.jpg",
     "sourceUrl": "https://ai-podcast.nvidia.com/",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-03",
     "imageKind": "source",
     "imageSource": "https://ai-podcast.nvidia.com/"
   }

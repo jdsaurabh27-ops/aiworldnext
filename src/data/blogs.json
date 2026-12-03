@@ -1,19 +1,84 @@
 [
   {
-    "id": 1,
-    "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+    "id": 63,
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
     "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-01",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
-    "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "date": "2026-12-03",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
+    "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
     "category": "AI Tools & Research",
     "author": "Hugging Face",
     "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
     "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/allenai/dr-tulu2"
+    "imageSource": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+  },
+  {
+    "id": 64,
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-12-02",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+    "link": "https://huggingface.co/blog/allenai/molmoweb2",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/allenai/molmoweb2"
+  },
+  {
+    "id": 65,
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-12-02",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+    "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+  },
+  {
+    "id": 66,
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-12-02",
+    "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
+    "link": "https://huggingface.co/blog/voice-code-bench",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/voice-code-bench"
+  },
+  {
+    "id": 1,
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "description": "Read the original report from Google DeepMind.",
+    "date": "2026-12-01",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "category": "AI Research",
+    "author": "Google DeepMind",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
   },
   {
     "id": 2,
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "date": "2026-12-01",
+    "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w1200-h630-n-nu-rw",
+    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "category": "AI Research",
+    "author": "Google DeepMind",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+  },
+  {
+    "id": 67,
     "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-01",
@@ -26,7 +91,7 @@
     "imageSource": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
   },
   {
-    "id": 3,
+    "id": 68,
     "title": "State of Open Source on Hugging Face: Fall 2026",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-30",
@@ -39,7 +104,7 @@
     "imageSource": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
   },
   {
-    "id": 4,
+    "id": 69,
     "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-30",
@@ -52,7 +117,7 @@
     "imageSource": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
   },
   {
-    "id": 5,
+    "id": 70,
     "title": "AutoFA: Towards Targeted AI Improvement",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-30",
@@ -65,7 +130,7 @@
     "imageSource": "https://huggingface.co/blog/nvidia/autofa"
   },
   {
-    "id": 6,
+    "id": 71,
     "title": "Edge AI in wonderland",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-30",
@@ -78,7 +143,7 @@
     "imageSource": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
   },
   {
-    "id": 7,
+    "id": 72,
     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-27",
@@ -91,7 +156,7 @@
     "imageSource": "https://huggingface.co/blog/video-trainium3"
   },
   {
-    "id": 8,
+    "id": 73,
     "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-26",
@@ -104,7 +169,7 @@
     "imageSource": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
   },
   {
-    "id": 9,
+    "id": 74,
     "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-26",
@@ -117,7 +182,7 @@
     "imageSource": "https://huggingface.co/blog/training-swarms"
   },
   {
-    "id": 10,
+    "id": 75,
     "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-25",
@@ -128,70 +193,5 @@
     "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
     "imageKind": "source",
     "imageSource": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"
-  },
-  {
-    "id": 11,
-    "title": "How to build and maintain an agentic evaluation",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-11-23",
-    "image": "https://huggingface.co/blog/assets/agentic-evals/thumbnail.png",
-    "link": "https://huggingface.co/blog/agentic-evals",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/agentic-evals"
-  },
-  {
-    "id": 12,
-    "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-11-20",
-    "image": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png",
-    "link": "https://huggingface.co/blog/inkling2mini",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/inkling2mini"
-  },
-  {
-    "id": 13,
-    "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-11-20",
-    "image": "https://huggingface.co/blog/assets/harness-adapters-at-scale/thumbnail.png",
-    "link": "https://huggingface.co/blog/harness-adapters-at-scale",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/harness-adapters-at-scale"
-  },
-  {
-    "id": 14,
-    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-11-18",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/6aeabf9f2efd990530425e58/faP4Su889q_DIgN3wmU9M.png",
-    "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"
-  },
-  {
-    "id": 15,
-    "title": "Why your fine-tuning job takes longer than the FLOPs say",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-11-18",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/J6DIf4Len_31Tj-CQlQXY.png",
-    "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time"
   }
 ]
