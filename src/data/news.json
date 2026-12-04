@@ -1,6 +1,83 @@
 [
   {
-    "id": 189,
+    "id": 1,
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "date": "2026-12-03",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+    "link": "https://openai.com/business/customer-stories/intuit",
+    "category": "AI News",
+    "imageKind": "source",
+    "imageSource": "https://openai.com/business/customer-stories/intuit"
+  },
+  {
+    "id": 2,
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "date": "2026-12-03",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
+    "link": "https://openai.com/business/customer-stories/pillsbury",
+    "category": "AI News",
+    "imageKind": "source",
+    "imageSource": "https://openai.com/business/customer-stories/pillsbury"
+  },
+  {
+    "id": 191,
+    "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+    "date": "2026-12-03",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800",
+    "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
+  },
+  {
+    "id": 192,
+    "title": "The most important indicator in AI hasn’t turned red yet",
+    "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "date": "2026-12-03",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588",
+    "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+  },
+  {
+    "id": 193,
+    "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+    "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told",
+    "date": "2026-12-03",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+    "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
+  },
+  {
+    "id": 194,
+    "title": "Dew’s new web browser is an Arc alternative with AI agents",
+    "description": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+    "date": "2026-12-03",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/sitesearch-dark.jpeg?resize=1200,777",
+    "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+  },
+  {
+    "id": 195,
+    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+    "description": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+    "date": "2026-12-03",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
+    "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+  },
+  {
+    "id": 196,
     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
     "description": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
     "date": "2026-12-03",
@@ -11,7 +88,40 @@
     "imageSource": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
   },
   {
-    "id": 1,
+    "id": 204,
+    "title": "Rethinking governance for AI at scale",
+    "description": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed",
+    "date": "2026-12-03",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-1.png?resize=1200,600",
+    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "category": "AI Research",
+    "imageKind": "source",
+    "imageSource": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+  },
+  {
+    "id": 205,
+    "title": "Building for two complementary modes of AI work",
+    "description": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer",
+    "date": "2026-12-03",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687.jpg?resize=1200,600",
+    "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "category": "AI Research",
+    "imageKind": "source",
+    "imageSource": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+  },
+  {
+    "id": 211,
+    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+    "description": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher",
+    "date": "2026-12-03",
+    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-scaled.jpg",
+    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+    "category": "AI Hardware",
+    "imageKind": "source",
+    "imageSource": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
+  },
+  {
+    "id": 3,
     "title": "The demand for frontier intelligence",
     "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
     "date": "2026-12-02",
@@ -22,7 +132,7 @@
     "imageSource": "https://openai.com/index/the-demand-for-frontier-intelligence"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
     "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
     "date": "2026-12-02",
@@ -33,7 +143,7 @@
     "imageSource": "https://openai.com/index/expanding-our-salesforce-partnership"
   },
   {
-    "id": 3,
+    "id": 5,
     "title": "Joint statement on transition to post-quantum cryptography",
     "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
     "date": "2026-12-02",
@@ -44,7 +154,7 @@
     "imageSource": "https://openai.com/index/joint-statement-post-quantum-cryptography"
   },
   {
-    "id": 4,
+    "id": 6,
     "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
     "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
     "date": "2026-12-02",
@@ -53,115 +163,5 @@
     "category": "AI News",
     "imageKind": "source",
     "imageSource": "https://openai.com/business/customer-stories/godaddy"
-  },
-  {
-    "id": 5,
-    "title": "Bringing dots to more people in ChatGPT",
-    "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-    "date": "2026-12-02",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
-    "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-    "category": "AI News",
-    "imageKind": "source",
-    "imageSource": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-  },
-  {
-    "id": 190,
-    "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-    "description": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-    "date": "2026-12-02",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
-    "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
-  },
-  {
-    "id": 191,
-    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-    "description": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-    "date": "2026-12-02",
-    "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
-    "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-  },
-  {
-    "id": 192,
-    "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-    "description": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-    "date": "2026-12-02",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/tariq.webp?resize=1200,801",
-    "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"
-  },
-  {
-    "id": 193,
-    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-    "description": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-    "date": "2026-12-02",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
-    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
-  },
-  {
-    "id": 194,
-    "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-    "description": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-    "date": "2026-12-02",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675",
-    "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
-  },
-  {
-    "id": 195,
-    "title": "AWS is making Anthropic Claude available on-premises for the first time",
-    "description": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-    "date": "2026-12-02",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
-    "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
-  },
-  {
-    "id": 196,
-    "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-    "description": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-    "date": "2026-12-02",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/accenture-ceo-julie-sweet-jio-platforms-md-akash-ambani.jpg?resize=1200,800",
-    "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
-  },
-  {
-    "id": 197,
-    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-    "description": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
-    "date": "2026-12-02",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ora-co-founders.jpg?resize=1200,800",
-    "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
-  },
-  {
-    "id": 203,
-    "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-    "description": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth",
-    "date": "2026-12-02",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2024/01/MIT-TR-Roundtables_12.7-Thumbnail-With-border-2.png?resize=1200,600",
-    "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-    "category": "AI Research",
-    "imageKind": "source",
-    "imageSource": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
   }
 ]

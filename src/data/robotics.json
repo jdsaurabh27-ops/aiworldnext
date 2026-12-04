@@ -1,17 +1,6 @@
 [
   {
     "id": 3,
-    "title": "Motional goes driverless in Las Vegas",
-    "description": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.",
-    "date": "2026-12-02",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
-    "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
-  },
-  {
-    "id": 5,
     "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
     "description": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for",
     "date": "2026-12-02",
@@ -23,17 +12,6 @@
   },
   {
     "id": 4,
-    "title": "There’s a lot of open-source robotics data all of a sudden",
-    "description": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-    "date": "2026-12-01",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/IMG_1827-rotated.jpg?resize=900,1200",
-    "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
-  },
-  {
-    "id": 6,
     "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
     "description": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific",
     "date": "2026-12-01",
@@ -44,7 +22,7 @@
     "imageSource": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
   },
   {
-    "id": 7,
+    "id": 5,
     "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
     "description": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks.",
     "date": "2026-12-01",
@@ -55,7 +33,7 @@
     "imageSource": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
   },
   {
-    "id": 8,
+    "id": 6,
     "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
     "description": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans",
     "date": "2026-11-25",
@@ -66,7 +44,7 @@
     "imageSource": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots"
   },
   {
-    "id": 9,
+    "id": 7,
     "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-11-20",
@@ -77,7 +55,7 @@
     "imageSource": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor"
   },
   {
-    "id": 10,
+    "id": 8,
     "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
     "description": "I am practicing brain surgery on a patient lying 6 meters away, out of my sight and reach. I press a foot pedal, activating the controller in my hand, and carefully steer a thin flexible",
     "date": "2026-11-16",
@@ -88,7 +66,7 @@
     "imageSource": "https://spectrum.ieee.org/telesurgery-stroke"
   },
   {
-    "id": 11,
+    "id": 9,
     "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
     "description": "This article is brought to you by VicOne . VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem.",
     "date": "2026-11-16",
@@ -99,7 +77,7 @@
     "imageSource": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security"
   },
   {
-    "id": 12,
+    "id": 10,
     "title": "Why Skydio Built a Lopsided Drone",
     "description": "Skydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made , this is a company that makes very cool",
     "date": "2026-11-15",
@@ -110,7 +88,7 @@
     "imageSource": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone"
   },
   {
-    "id": 13,
+    "id": 11,
     "title": "Video Friday: NASA PROMISEs a New Moon Rover",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-11-13",
@@ -132,7 +110,7 @@
     "imageSource": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
   },
   {
-    "id": 14,
+    "id": 12,
     "title": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
     "description": "Robotics companies are investing heavily in the belief that data will solve the most difficult problems in robotics. Once AI systems have ingested enough data from human demonstrations, the thinking goes, robots will be able",
     "date": "2026-11-09",
@@ -143,7 +121,7 @@
     "imageSource": "https://spectrum.ieee.org/agentic-robotics"
   },
   {
-    "id": 15,
+    "id": 13,
     "title": "Video Friday: Room-Scale Cable-Driven Home Robot Tidies Up",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-11-06",
@@ -154,7 +132,7 @@
     "imageSource": "https://spectrum.ieee.org/video-friday-home-cable-robot"
   },
   {
-    "id": 16,
+    "id": 14,
     "title": "Are Drone Ports the Next Annoying Tech Neighbor?",
     "description": "Rick and Marcia LeCompte loved to watch the Cooper’s hawks that frequented a sweet-gum tree in their yard in Baton Rouge, La. But this October, the hawks were gone. Marcia LeCompte is convinced the birds",
     "date": "2026-11-04",
@@ -163,5 +141,27 @@
     "category": "Robotics",
     "imageKind": "source",
     "imageSource": "https://spectrum.ieee.org/drone-delivery-noise"
+  },
+  {
+    "id": 15,
+    "title": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation",
+    "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
+    "date": "2026-10-30",
+    "image": "https://spectrum.ieee.org/media-library/image.webp?id=68558917&width=1200&height=600&coordinates=0%2C69%2C0%2C69",
+    "link": "https://spectrum.ieee.org/video-friday-whole-body-manipulation",
+    "category": "Robotics",
+    "imageKind": "source",
+    "imageSource": "https://spectrum.ieee.org/video-friday-whole-body-manipulation"
+  },
+  {
+    "id": 16,
+    "title": "Your Robot’s Safety Functions Already Work. What If the Input Lies?",
+    "description": "This article is brought to you by VicOne . A mobile robot slows for someone in a hallway. A collaborative arm eases its movement as a worker approaches. A humanoid pauses to let a person",
+    "date": "2026-10-27",
+    "image": "https://spectrum.ieee.org/media-library/humanoid-robot-and-robot-dog-meet-a-woman-on-a-sunny-terrace-at-sunset.jpg?id=68002098&width=1200&height=600&coordinates=0%2C149%2C0%2C150",
+    "link": "https://spectrum.ieee.org/ai-robot-safety-cybersecurity-vicone",
+    "category": "Robotics",
+    "imageKind": "source",
+    "imageSource": "https://spectrum.ieee.org/ai-robot-safety-cybersecurity-vicone"
   }
 ]
