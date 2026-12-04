@@ -1,6 +1,17 @@
 [
   {
-    "id": 3,
+    "id": 4,
+    "title": "Video Friday: The Robot You’ll Want to Hug",
+    "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
+    "date": "2026-12-04",
+    "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68826904&width=1200&height=600&coordinates=0%2C200%2C0%2C200",
+    "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+    "category": "Robotics",
+    "imageKind": "source",
+    "imageSource": "https://spectrum.ieee.org/video-friday-general-purpose-robot"
+  },
+  {
+    "id": 1,
     "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
     "description": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for",
     "date": "2026-12-02",
@@ -11,7 +22,7 @@
     "imageSource": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
   },
   {
-    "id": 4,
+    "id": 2,
     "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
     "description": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific",
     "date": "2026-12-01",
@@ -22,7 +33,7 @@
     "imageSource": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
   },
   {
-    "id": 5,
+    "id": 3,
     "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
     "description": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks.",
     "date": "2026-12-01",
@@ -33,7 +44,7 @@
     "imageSource": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
   },
   {
-    "id": 6,
+    "id": 5,
     "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
     "description": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans",
     "date": "2026-11-25",
@@ -44,7 +55,7 @@
     "imageSource": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots"
   },
   {
-    "id": 7,
+    "id": 6,
     "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-11-20",
@@ -55,7 +66,7 @@
     "imageSource": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor"
   },
   {
-    "id": 8,
+    "id": 7,
     "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
     "description": "I am practicing brain surgery on a patient lying 6 meters away, out of my sight and reach. I press a foot pedal, activating the controller in my hand, and carefully steer a thin flexible",
     "date": "2026-11-16",
@@ -66,7 +77,7 @@
     "imageSource": "https://spectrum.ieee.org/telesurgery-stroke"
   },
   {
-    "id": 9,
+    "id": 8,
     "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
     "description": "This article is brought to you by VicOne . VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem.",
     "date": "2026-11-16",
@@ -77,7 +88,7 @@
     "imageSource": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security"
   },
   {
-    "id": 10,
+    "id": 9,
     "title": "Why Skydio Built a Lopsided Drone",
     "description": "Skydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made , this is a company that makes very cool",
     "date": "2026-11-15",
@@ -88,7 +99,7 @@
     "imageSource": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone"
   },
   {
-    "id": 11,
+    "id": 10,
     "title": "Video Friday: NASA PROMISEs a New Moon Rover",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-11-13",
@@ -99,18 +110,7 @@
     "imageSource": "https://spectrum.ieee.org/video-friday-moon-rover-promise"
   },
   {
-    "id": 1,
-    "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-    "description": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-    "date": "2026-11-09",
-    "image": "https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w1200-h630-n-nu-rw",
-    "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-    "category": "AI Research",
-    "imageKind": "source",
-    "imageSource": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
-  },
-  {
-    "id": 12,
+    "id": 11,
     "title": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
     "description": "Robotics companies are investing heavily in the belief that data will solve the most difficult problems in robotics. Once AI systems have ingested enough data from human demonstrations, the thinking goes, robots will be able",
     "date": "2026-11-09",
@@ -121,7 +121,7 @@
     "imageSource": "https://spectrum.ieee.org/agentic-robotics"
   },
   {
-    "id": 13,
+    "id": 12,
     "title": "Video Friday: Room-Scale Cable-Driven Home Robot Tidies Up",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-11-06",
@@ -132,7 +132,7 @@
     "imageSource": "https://spectrum.ieee.org/video-friday-home-cable-robot"
   },
   {
-    "id": 14,
+    "id": 13,
     "title": "Are Drone Ports the Next Annoying Tech Neighbor?",
     "description": "Rick and Marcia LeCompte loved to watch the Cooper’s hawks that frequented a sweet-gum tree in their yard in Baton Rouge, La. But this October, the hawks were gone. Marcia LeCompte is convinced the birds",
     "date": "2026-11-04",
@@ -143,7 +143,7 @@
     "imageSource": "https://spectrum.ieee.org/drone-delivery-noise"
   },
   {
-    "id": 15,
+    "id": 14,
     "title": "Video Friday: Spot Plays to Show Its Whole-Body Manipulation",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-10-30",
@@ -154,7 +154,7 @@
     "imageSource": "https://spectrum.ieee.org/video-friday-whole-body-manipulation"
   },
   {
-    "id": 16,
+    "id": 15,
     "title": "Your Robot’s Safety Functions Already Work. What If the Input Lies?",
     "description": "This article is brought to you by VicOne . A mobile robot slows for someone in a hallway. A collaborative arm eases its movement as a worker approaches. A humanoid pauses to let a person",
     "date": "2026-10-27",

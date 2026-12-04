@@ -1,6 +1,50 @@
 [
   {
     "id": 1,
+    "title": "Expanding AI access for California’s public servants",
+    "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "date": "2026-12-04",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+    "link": "https://openai.com/index/expanding-ai-access-california-government",
+    "category": "AI News",
+    "imageKind": "source",
+    "imageSource": "https://openai.com/index/expanding-ai-access-california-government"
+  },
+  {
+    "id": 192,
+    "title": "The biggest obstacle to runaway AI is paying for compute",
+    "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "date": "2026-12-04",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
+    "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+  },
+  {
+    "id": 205,
+    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits",
+    "date": "2026-12-04",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
+    "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+    "category": "AI Research",
+    "imageKind": "source",
+    "imageSource": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+  },
+  {
+    "id": 206,
+    "title": "Here’s how AI is hijacking the drug industry from the inside",
+    "description": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went",
+    "date": "2026-12-04",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
+    "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "category": "AI Research",
+    "imageKind": "source",
+    "imageSource": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+  },
+  {
+    "id": 2,
     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
     "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
     "date": "2026-12-03",
@@ -11,7 +55,7 @@
     "imageSource": "https://openai.com/business/customer-stories/intuit"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "Pillsbury is rethinking access to its collective legal knowledge",
     "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
     "date": "2026-12-03",
@@ -22,7 +66,7 @@
     "imageSource": "https://openai.com/business/customer-stories/pillsbury"
   },
   {
-    "id": 191,
+    "id": 193,
     "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
     "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
     "date": "2026-12-03",
@@ -33,7 +77,7 @@
     "imageSource": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
   },
   {
-    "id": 192,
+    "id": 194,
     "title": "The most important indicator in AI hasn’t turned red yet",
     "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
     "date": "2026-12-03",
@@ -44,7 +88,7 @@
     "imageSource": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
   },
   {
-    "id": 193,
+    "id": 195,
     "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
     "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told",
     "date": "2026-12-03",
@@ -55,7 +99,7 @@
     "imageSource": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
   },
   {
-    "id": 194,
+    "id": 196,
     "title": "Dew’s new web browser is an Arc alternative with AI agents",
     "description": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
     "date": "2026-12-03",
@@ -66,7 +110,7 @@
     "imageSource": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
   },
   {
-    "id": 195,
+    "id": 197,
     "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
     "description": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
     "date": "2026-12-03",
@@ -77,7 +121,7 @@
     "imageSource": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
   },
   {
-    "id": 196,
+    "id": 198,
     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
     "description": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
     "date": "2026-12-03",
@@ -88,7 +132,7 @@
     "imageSource": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
   },
   {
-    "id": 204,
+    "id": 207,
     "title": "Rethinking governance for AI at scale",
     "description": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed",
     "date": "2026-12-03",
@@ -99,7 +143,7 @@
     "imageSource": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
   },
   {
-    "id": 205,
+    "id": 208,
     "title": "Building for two complementary modes of AI work",
     "description": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer",
     "date": "2026-12-03",
@@ -119,49 +163,5 @@
     "category": "AI Hardware",
     "imageKind": "source",
     "imageSource": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/"
-  },
-  {
-    "id": 3,
-    "title": "The demand for frontier intelligence",
-    "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-    "date": "2026-12-02",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
-    "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "category": "AI News",
-    "imageKind": "source",
-    "imageSource": "https://openai.com/index/the-demand-for-frontier-intelligence"
-  },
-  {
-    "id": 4,
-    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-    "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-    "date": "2026-12-02",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
-    "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-    "category": "AI News",
-    "imageKind": "source",
-    "imageSource": "https://openai.com/index/expanding-our-salesforce-partnership"
-  },
-  {
-    "id": 5,
-    "title": "Joint statement on transition to post-quantum cryptography",
-    "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-    "date": "2026-12-02",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/4i5JSEfHzmpKdlymmK1xpy/956a70024fcb0287d1a456f6718c8625/Post-quantum-cryptography-floral-SEO.png?w=1600&h=900&fit=fill",
-    "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-    "category": "AI News",
-    "imageKind": "source",
-    "imageSource": "https://openai.com/index/joint-statement-post-quantum-cryptography"
-  },
-  {
-    "id": 6,
-    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-    "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
-    "date": "2026-12-02",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill",
-    "link": "https://openai.com/business/customer-stories/godaddy",
-    "category": "AI News",
-    "imageKind": "source",
-    "imageSource": "https://openai.com/business/customer-stories/godaddy"
   }
 ]
