@@ -1,6 +1,39 @@
 [
   {
-    "id": 193,
+    "id": 1,
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "date": "2026-12-05",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "category": "AI News",
+    "imageKind": "source",
+    "imageSource": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  },
+  {
+    "id": 194,
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "date": "2026-12-05",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+  },
+  {
+    "id": 195,
+    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+    "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+    "date": "2026-12-05",
+    "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+  },
+  {
+    "id": 196,
     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
     "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
     "date": "2026-12-05",
@@ -11,7 +44,7 @@
     "imageSource": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
   },
   {
-    "id": 1,
+    "id": 2,
     "title": "Expanding AI access for California’s public servants",
     "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
     "date": "2026-12-04",
@@ -22,7 +55,7 @@
     "imageSource": "https://openai.com/index/expanding-ai-access-california-government"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "Sierra completes 3 months of work in 2 days with Codex",
     "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
     "date": "2026-12-04",
@@ -33,7 +66,7 @@
     "imageSource": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
   },
   {
-    "id": 194,
+    "id": 197,
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
     "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
     "date": "2026-12-04",
@@ -44,7 +77,7 @@
     "imageSource": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
   },
   {
-    "id": 195,
+    "id": 198,
     "title": "The biggest obstacle to runaway AI is paying for compute",
     "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
     "date": "2026-12-04",
@@ -77,7 +110,7 @@
     "imageSource": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
     "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
     "date": "2026-12-03",
@@ -88,7 +121,7 @@
     "imageSource": "https://openai.com/business/customer-stories/intuit"
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "Pillsbury is rethinking access to its collective legal knowledge",
     "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
     "date": "2026-12-03",
@@ -99,7 +132,7 @@
     "imageSource": "https://openai.com/business/customer-stories/pillsbury"
   },
   {
-    "id": 196,
+    "id": 199,
     "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
     "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
     "date": "2026-12-03",
@@ -110,7 +143,7 @@
     "imageSource": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
   },
   {
-    "id": 197,
+    "id": 200,
     "title": "The most important indicator in AI hasn’t turned red yet",
     "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
     "date": "2026-12-03",
@@ -121,7 +154,7 @@
     "imageSource": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
   },
   {
-    "id": 198,
+    "id": 201,
     "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
     "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told",
     "date": "2026-12-03",
@@ -130,38 +163,5 @@
     "category": "AI Industry",
     "imageKind": "source",
     "imageSource": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
-  },
-  {
-    "id": 199,
-    "title": "Dew’s new web browser is an Arc alternative with AI agents",
-    "description": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-    "date": "2026-12-03",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/sitesearch-dark.jpeg?resize=1200,777",
-    "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
-  },
-  {
-    "id": 200,
-    "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-    "description": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
-    "date": "2026-12-03",
-    "image": "https://techcrunch.com/wp-content/uploads/2024/09/wordpress-v2.jpg?resize=1200,675",
-    "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
-  },
-  {
-    "id": 201,
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "description": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-    "date": "2026-12-03",
-    "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
-    "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
   }
 ]
