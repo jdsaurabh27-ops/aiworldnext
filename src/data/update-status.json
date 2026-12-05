@@ -1,5 +1,5 @@
 {
-  "runDate": "2026-12-04",
+  "runDate": "2026-12-05",
   "sections": {
     "news": {
       "status": "updated",
@@ -19,7 +19,7 @@
     },
     "events": {
       "status": "updated",
-      "entries": 44
+      "entries": 43
     },
     "products": {
       "status": "updated",
@@ -28,8 +28,8 @@
     },
     "companies": {
       "status": "updated",
-      "checked": 10,
-      "retained": 2
+      "checked": 11,
+      "retained": 1
     },
     "startups": {
       "status": "updated",
