@@ -3,15 +3,15 @@
     "id": 1,
     "title": "Latent Space: The AI Engineer Podcast",
     "host": "Latent Space",
-    "description": "Latest episode: Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv. Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models.",
-    "link": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+    "description": "Latest episode: The Case for AI Systems Engineering. A systems thinking approach to AI Engineering",
+    "link": "https://latent.space/p/aisys/",
     "category": "AI Engineering",
     "image": "https://latent.space/og/228169dfc525ba8bee689d238592e47e35d7483e76d4fa80a3175618a3719786.jpg",
     "sourceUrl": "https://www.latent.space/podcast",
     "checkedAt": "2026-12-06",
     "imageKind": "source",
     "imageSource": "https://www.latent.space/podcast",
-    "latestEpisode": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv"
+    "latestEpisode": "The Case for AI Systems Engineering"
   },
   {
     "id": 2,

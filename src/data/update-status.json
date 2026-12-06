@@ -28,8 +28,8 @@
     },
     "companies": {
       "status": "updated",
-      "checked": 11,
-      "retained": 1
+      "checked": 10,
+      "retained": 2
     },
     "startups": {
       "status": "updated",
@@ -38,8 +38,8 @@
     },
     "podcasts": {
       "status": "updated",
-      "checked": 3,
-      "retained": 1
+      "checked": 2,
+      "retained": 2
     },
     "community": {
       "status": "updated",

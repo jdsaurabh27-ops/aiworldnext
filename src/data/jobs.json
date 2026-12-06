@@ -1,6 +1,6 @@
 [
   {
-    "id": 283,
+    "id": 284,
     "title": "Data Scientist",
     "description": "Data Scientist at Peloton. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -234,7 +234,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 284,
+    "id": 283,
     "title": "Data Scientist",
     "description": "Data Scientist at Peloton. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -390,7 +390,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 548,
+    "id": 547,
     "title": "Operations Research Scientist",
     "description": "Operations Research Scientist at DoorDash. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -533,7 +533,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 278,
+    "id": 279,
     "title": "Principal Machine Learning Engineer",
     "description": "Principal Machine Learning Engineer at Zscaler. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -780,20 +780,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 466,
-    "title": "Senior Forward Deployed Data Scientist",
-    "description": "Senior Forward Deployed Data Scientist at Intercom. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://job-boards.greenhouse.io/intercom/jobs/8416775",
-    "company": "Intercom",
-    "location": "Chicago, Illinois",
-    "salary": "Not specified",
-    "date": "2026-11-25",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 468,
+    "id": 467,
     "title": "Senior Forward Deployed Data Scientist",
     "description": "Senior Forward Deployed Data Scientist at Intercom. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -806,20 +793,20 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 478,
-    "title": "Staff Data Scientist, Firefox",
-    "description": "Staff Data Scientist, Firefox at Mozilla. Open the official application link to review the requirements.",
+    "id": 468,
+    "title": "Senior Forward Deployed Data Scientist",
+    "description": "Senior Forward Deployed Data Scientist at Intercom. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
-    "link": "https://job-boards.greenhouse.io/mozilla/jobs/8265662",
-    "company": "Mozilla",
-    "location": "Remote",
+    "link": "https://job-boards.greenhouse.io/intercom/jobs/8416775",
+    "company": "Intercom",
+    "location": "Chicago, Illinois",
     "salary": "Not specified",
     "date": "2026-11-25",
     "category": "Machine Learning & Data Science",
     "imageKind": "placeholder"
   },
   {
-    "id": 479,
+    "id": 478,
     "title": "Staff Data Scientist, Firefox",
     "description": "Staff Data Scientist, Firefox at Mozilla. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -832,7 +819,20 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 498,
+    "id": 479,
+    "title": "Staff Data Scientist, Firefox",
+    "description": "Staff Data Scientist, Firefox at Mozilla. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://job-boards.greenhouse.io/mozilla/jobs/8265662",
+    "company": "Mozilla",
+    "location": "Remote",
+    "salary": "Not specified",
+    "date": "2026-11-25",
+    "category": "Machine Learning & Data Science",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 495,
     "title": "Senior AI Engineer - Enterprise Agentic Systems",
     "description": "Senior AI Engineer - Enterprise Agentic Systems at Rubrik. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -884,7 +884,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 737,
+    "id": 735,
     "title": "Sr. AI Engineer",
     "description": "Sr. AI Engineer at 6sense. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -1209,7 +1209,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 497,
+    "id": 494,
     "title": "Senior AI Engineer - Enterprise Agentic Systems",
     "description": "Senior AI Engineer - Enterprise Agentic Systems at Rubrik. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
