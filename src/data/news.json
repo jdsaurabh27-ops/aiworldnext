@@ -11,7 +11,7 @@
     "imageSource": "https://openai.com/index/joint-statement-recent-advances-cryptography"
   },
   {
-    "id": 194,
+    "id": 192,
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
     "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
     "date": "2026-12-05",
@@ -22,7 +22,7 @@
     "imageSource": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
   },
   {
-    "id": 195,
+    "id": 193,
     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
     "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
     "date": "2026-12-05",
@@ -33,7 +33,7 @@
     "imageSource": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
   },
   {
-    "id": 196,
+    "id": 194,
     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
     "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
     "date": "2026-12-05",
@@ -66,7 +66,7 @@
     "imageSource": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
   },
   {
-    "id": 197,
+    "id": 195,
     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
     "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
     "date": "2026-12-04",
@@ -77,7 +77,7 @@
     "imageSource": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
   },
   {
-    "id": 198,
+    "id": 196,
     "title": "The biggest obstacle to runaway AI is paying for compute",
     "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
     "date": "2026-12-04",
@@ -88,7 +88,7 @@
     "imageSource": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
   },
   {
-    "id": 204,
+    "id": 202,
     "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
     "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits",
     "date": "2026-12-04",
@@ -99,7 +99,7 @@
     "imageSource": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
   },
   {
-    "id": 205,
+    "id": 203,
     "title": "Here’s how AI is hijacking the drug industry from the inside",
     "description": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went",
     "date": "2026-12-04",
@@ -132,7 +132,7 @@
     "imageSource": "https://openai.com/business/customer-stories/pillsbury"
   },
   {
-    "id": 199,
+    "id": 197,
     "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
     "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
     "date": "2026-12-03",
@@ -143,7 +143,7 @@
     "imageSource": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
   },
   {
-    "id": 200,
+    "id": 198,
     "title": "The most important indicator in AI hasn’t turned red yet",
     "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
     "date": "2026-12-03",
@@ -154,7 +154,7 @@
     "imageSource": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
   },
   {
-    "id": 201,
+    "id": 199,
     "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
     "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told",
     "date": "2026-12-03",
