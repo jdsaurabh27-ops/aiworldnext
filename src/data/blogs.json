@@ -1,6 +1,6 @@
 [
   {
-    "id": 62,
+    "id": 1,
     "title": "Ash: a leading Physical AI model built for the edge",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-04",
@@ -13,7 +13,7 @@
     "imageSource": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
   },
   {
-    "id": 63,
+    "id": 2,
     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-04",
@@ -26,7 +26,7 @@
     "imageSource": "https://huggingface.co/blog/qwen4"
   },
   {
-    "id": 64,
+    "id": 3,
     "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-03",
@@ -39,7 +39,7 @@
     "imageSource": "https://huggingface.co/blog/allenai/molmo3"
   },
   {
-    "id": 65,
+    "id": 4,
     "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-03",
@@ -52,7 +52,7 @@
     "imageSource": "https://huggingface.co/blog/qvac/visionpsy2-blog"
   },
   {
-    "id": 66,
+    "id": 5,
     "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-02",
@@ -65,7 +65,7 @@
     "imageSource": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
   },
   {
-    "id": 67,
+    "id": 6,
     "title": "Voice Code Bench joins the Open ASR Leaderboard",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-02",
@@ -78,33 +78,7 @@
     "imageSource": "https://huggingface.co/blog/voice-code-bench"
   },
   {
-    "id": 1,
-    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-    "description": "Read the original report from Google DeepMind.",
-    "date": "2026-12-01",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-    "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-    "category": "AI Research",
-    "author": "Google DeepMind",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
-  },
-  {
-    "id": 2,
-    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-    "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-    "date": "2026-12-01",
-    "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w1200-h630-n-nu-rw",
-    "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-    "category": "AI Research",
-    "author": "Google DeepMind",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
-  },
-  {
-    "id": 68,
+    "id": 7,
     "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-01",
@@ -117,7 +91,7 @@
     "imageSource": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
   },
   {
-    "id": 69,
+    "id": 8,
     "title": "State of Open Source on Hugging Face: Fall 2026",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-30",
@@ -130,7 +104,7 @@
     "imageSource": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
   },
   {
-    "id": 70,
+    "id": 9,
     "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-30",
@@ -143,7 +117,7 @@
     "imageSource": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
   },
   {
-    "id": 71,
+    "id": 10,
     "title": "AutoFA: Towards Targeted AI Improvement",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-30",
@@ -156,7 +130,7 @@
     "imageSource": "https://huggingface.co/blog/nvidia/autofa"
   },
   {
-    "id": 72,
+    "id": 11,
     "title": "Edge AI in wonderland",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-30",
@@ -169,7 +143,7 @@
     "imageSource": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
   },
   {
-    "id": 73,
+    "id": 12,
     "title": "Evaluating agents entirely on the Hub",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-28",
@@ -182,7 +156,7 @@
     "imageSource": "https://huggingface.co/blog/agent-evals-on-the-hub"
   },
   {
-    "id": 74,
+    "id": 13,
     "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-27",
@@ -193,5 +167,31 @@
     "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
     "imageKind": "source",
     "imageSource": "https://huggingface.co/blog/video-trainium3"
+  },
+  {
+    "id": 14,
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-11-26",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png",
+    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+  },
+  {
+    "id": 15,
+    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-11-26",
+    "image": "https://huggingface.co/blog/assets/training-swarms/thumbnail.png",
+    "link": "https://huggingface.co/blog/training-swarms",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/training-swarms"
   }
 ]
