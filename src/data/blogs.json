@@ -1,6 +1,45 @@
 [
   {
-    "id": 57,
+    "id": 1,
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "description": "Read the original report from Google DeepMind.",
+    "date": "2026-12-08",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "category": "AI Research",
+    "author": "Google DeepMind",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+  },
+  {
+    "id": 58,
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-12-08",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+    "link": "https://huggingface.co/blog/allenai/specter3",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/allenai/specter3"
+  },
+  {
+    "id": 59,
+    "title": "Post-quantum SSH on the Hub",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-12-08",
+    "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+    "link": "https://huggingface.co/blog/ssh-post-quantum",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/ssh-post-quantum"
+  },
+  {
+    "id": 60,
     "title": "Harness Adapters for All, Now!",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-07",
@@ -13,7 +52,7 @@
     "imageSource": "https://huggingface.co/blog/harness-adapters-for-all"
   },
   {
-    "id": 58,
+    "id": 61,
     "title": "Ash: a leading Physical AI model built for the edge",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-04",
@@ -26,7 +65,7 @@
     "imageSource": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
   },
   {
-    "id": 59,
+    "id": 62,
     "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-04",
@@ -39,20 +78,7 @@
     "imageSource": "https://huggingface.co/blog/qwen4"
   },
   {
-    "id": 60,
-    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-03",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
-    "link": "https://huggingface.co/blog/allenai/molmo3",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/allenai/molmo3"
-  },
-  {
-    "id": 61,
+    "id": 63,
     "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-03",
@@ -65,7 +91,7 @@
     "imageSource": "https://huggingface.co/blog/qvac/visionpsy2-blog"
   },
   {
-    "id": 62,
+    "id": 64,
     "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-02",
@@ -78,7 +104,7 @@
     "imageSource": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
   },
   {
-    "id": 63,
+    "id": 65,
     "title": "Voice Code Bench joins the Open ASR Leaderboard",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-02",
@@ -91,7 +117,7 @@
     "imageSource": "https://huggingface.co/blog/voice-code-bench"
   },
   {
-    "id": 1,
+    "id": 2,
     "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
     "description": "Read the original report from Google DeepMind.",
     "date": "2026-12-01",
@@ -104,7 +130,7 @@
     "imageSource": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "Accurate scientific data curation and citation verification with Google Antigravity",
     "description": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
     "date": "2026-12-01",
@@ -117,7 +143,7 @@
     "imageSource": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
   },
   {
-    "id": 64,
+    "id": 66,
     "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-01",
@@ -130,7 +156,7 @@
     "imageSource": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
   },
   {
-    "id": 65,
+    "id": 67,
     "title": "State of Open Source on Hugging Face: Fall 2026",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-30",
@@ -143,7 +169,7 @@
     "imageSource": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
   },
   {
-    "id": 66,
+    "id": 68,
     "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-30",
@@ -156,7 +182,7 @@
     "imageSource": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
   },
   {
-    "id": 67,
+    "id": 69,
     "title": "AutoFA: Towards Targeted AI Improvement",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-11-30",
@@ -167,31 +193,5 @@
     "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
     "imageKind": "source",
     "imageSource": "https://huggingface.co/blog/nvidia/autofa"
-  },
-  {
-    "id": 68,
-    "title": "Edge AI in wonderland",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-11-30",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/65a519cac0e637bd9cfb98e2/Vc6p03K7pfy_Lymy4tDGc.jpeg",
-    "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
-  },
-  {
-    "id": 69,
-    "title": "Evaluating agents entirely on the Hub",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-11-28",
-    "image": "https://huggingface.co/blog/assets/agent-evals-on-the-hub/thumbnail.png",
-    "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/agent-evals-on-the-hub"
   }
 ]
