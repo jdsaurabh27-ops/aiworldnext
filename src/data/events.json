@@ -34,28 +34,6 @@
   },
   {
     "id": 4,
-    "title": "ACSAC ARTMAN 2026: Resilient and Trustworthy ML",
-    "date": "2026-12-08",
-    "endDate": "2026-12-08",
-    "location": "See official event page",
-    "type": "AI Event",
-    "description": "Event date: December 8, 2026 ARTMAN takes place December 8 alongside ACSAC in Los Angeles. The workshop examines resilient and trustworthy machine-learning systems through testing, simulation, verification, and validation. Its scope includes adversarial threats, accidental",
-    "url": "https://www.ai-redteam.com/insights/acsac-artman-2026/",
-    "featured": true
-  },
-  {
-    "id": 5,
-    "title": "Black Hat Europe AI Security Summit 2026",
-    "date": "2026-12-08",
-    "endDate": "2026-12-08",
-    "location": "See official event page",
-    "type": "AI Event",
-    "description": "Event date: December 8, 2026 This separately ticketed summit takes place December 8 at Excel London, before the December 9–10 Briefings. Its focus includes agentic-AI controls, security risks, governance, and regulatory considerations. The summit pass",
-    "url": "https://www.ai-redteam.com/insights/black-hat-europe-ai-security-summit-2026/",
-    "featured": false
-  },
-  {
-    "id": 6,
     "title": "GovAI Coalition Summit 2026",
     "date": "2026-12-09",
     "endDate": "2026-12-11",
@@ -63,10 +41,10 @@
     "type": "AI Event",
     "description": "Event date: December 9, 2026 - December 11, 2026 The summit meets December 9–10 at the San Jose Convention Center, followed by a public-sector town hall on December 11. Its agenda covers accountable AI procurement,",
     "url": "https://www.ai-redteam.com/insights/govai-coalition-summit-2026/",
-    "featured": false
+    "featured": true
   },
   {
-    "id": 7,
+    "id": 5,
     "title": "NUS AI Governance and Liability Conference 2026",
     "date": "2026-12-10",
     "endDate": "2026-12-11",
@@ -77,7 +55,7 @@
     "featured": false
   },
   {
-    "id": 8,
+    "id": 6,
     "title": "NeurIPS 2026: Agents in the Wild — Safety, Security and Beyond",
     "date": "2026-12-11",
     "endDate": "2026-12-11",
@@ -88,7 +66,7 @@
     "featured": false
   },
   {
-    "id": 9,
+    "id": 7,
     "title": "NeurIPS 2026: Managing Agents That Manage Agents",
     "date": "2026-12-11",
     "endDate": "2026-12-11",
@@ -99,7 +77,7 @@
     "featured": false
   },
   {
-    "id": 10,
+    "id": 8,
     "title": "NeurIPS 2026: Who Verifies the Agents?",
     "date": "2026-12-12",
     "endDate": "2026-12-12",
@@ -110,7 +88,7 @@
     "featured": false
   },
   {
-    "id": 11,
+    "id": 9,
     "title": "NeurIPS 2026: Can We Trust AI Evaluation?",
     "date": "2026-12-12",
     "endDate": "2026-12-12",
@@ -121,7 +99,7 @@
     "featured": false
   },
   {
-    "id": 12,
+    "id": 10,
     "title": "SCCE AI & Compliance Conference — January 2027",
     "date": "2027-01-21",
     "endDate": "2027-01-21",
@@ -132,7 +110,7 @@
     "featured": false
   },
   {
-    "id": 13,
+    "id": 11,
     "title": "AAAI-27",
     "date": "2027-02-16",
     "endDate": "2027-02-23",
@@ -143,7 +121,7 @@
     "featured": false
   },
   {
-    "id": 14,
+    "id": 12,
     "title": "Black Hat Asia 2027",
     "date": "2027-02-28",
     "endDate": "2027-03-03",
@@ -154,7 +132,7 @@
     "featured": false
   },
   {
-    "id": 15,
+    "id": 13,
     "title": "Data & AI Governance Conference Europe 2027",
     "date": "2027-03-15",
     "endDate": "2027-03-19",
@@ -165,7 +143,7 @@
     "featured": false
   },
   {
-    "id": 16,
+    "id": 14,
     "title": "Agentics Day: MCP + Agents Europe 2027",
     "date": "2027-03-15",
     "endDate": "2027-03-15",
@@ -176,7 +154,7 @@
     "featured": false
   },
   {
-    "id": 17,
+    "id": 15,
     "title": "IAPP Global Summit 2027",
     "date": "2027-03-21",
     "endDate": "2027-03-24",
@@ -187,7 +165,7 @@
     "featured": false
   },
   {
-    "id": 18,
+    "id": 16,
     "title": "NDSS Symposium 2027",
     "date": "2027-03-22",
     "endDate": "2027-03-26",
@@ -198,7 +176,7 @@
     "featured": false
   },
   {
-    "id": 19,
+    "id": 17,
     "title": "IAPP UK Intensive + AI Governance Global 2027",
     "date": "2027-04-05",
     "endDate": "2027-04-08",
@@ -209,7 +187,7 @@
     "featured": false
   },
   {
-    "id": 20,
+    "id": 18,
     "title": "RSAC 2027 Conference",
     "date": "2027-04-05",
     "endDate": "2027-04-08",
@@ -220,7 +198,7 @@
     "featured": false
   },
   {
-    "id": 21,
+    "id": 19,
     "title": "ETSI AI and Data Conference 2027",
     "date": "2027-04-13",
     "endDate": "2027-04-15",
@@ -231,7 +209,7 @@
     "featured": false
   },
   {
-    "id": 22,
+    "id": 20,
     "title": "ICLR 2027",
     "date": "2027-04-26",
     "endDate": "2027-04-30",
@@ -242,7 +220,7 @@
     "featured": false
   },
   {
-    "id": 23,
+    "id": 21,
     "title": "SANS AI Cybersecurity Summit Spring 2027",
     "date": "2027-04-27",
     "endDate": "2027-04-28",
@@ -253,7 +231,7 @@
     "featured": false
   },
   {
-    "id": 24,
+    "id": 22,
     "title": "AGNTCon + MCPCon North America 2027",
     "date": "2027-04-28",
     "endDate": "2027-04-29",
@@ -264,7 +242,7 @@
     "featured": false
   },
   {
-    "id": 25,
+    "id": 23,
     "title": "IEEE SaTML 2027",
     "date": "2027-05-03",
     "endDate": "2027-05-06",
@@ -275,7 +253,7 @@
     "featured": false
   },
   {
-    "id": 26,
+    "id": 24,
     "title": "IEEE Symposium on Security and Privacy 2027",
     "date": "2027-05-17",
     "endDate": "2027-05-20",
@@ -286,7 +264,7 @@
     "featured": false
   },
   {
-    "id": 27,
+    "id": 25,
     "title": "IAPP Canada Symposium 2027",
     "date": "2027-05-25",
     "endDate": "2027-05-28",
@@ -297,7 +275,7 @@
     "featured": false
   },
   {
-    "id": 28,
+    "id": 26,
     "title": "ACM FAccT 2027",
     "date": "2027-06-21",
     "endDate": "2027-06-24",
@@ -308,7 +286,7 @@
     "featured": false
   },
   {
-    "id": 29,
+    "id": 27,
     "title": "OWASP Global AppSec EU 2027",
     "date": "2027-06-21",
     "endDate": "2027-06-25",
@@ -319,7 +297,7 @@
     "featured": false
   },
   {
-    "id": 30,
+    "id": 28,
     "title": "SCCE AI & Compliance Conference — July 2027",
     "date": "2027-07-15",
     "endDate": "2027-07-15",
@@ -330,7 +308,7 @@
     "featured": false
   },
   {
-    "id": 31,
+    "id": 29,
     "title": "Privacy Enhancing Technologies Symposium 2027",
     "date": "2027-07-19",
     "endDate": "2027-07-24",
@@ -341,7 +319,7 @@
     "featured": false
   },
   {
-    "id": 32,
+    "id": 30,
     "title": "Black Hat USA 2027",
     "date": "2027-07-31",
     "endDate": "2027-08-05",
@@ -352,7 +330,7 @@
     "featured": false
   },
   {
-    "id": 33,
+    "id": 31,
     "title": "DEF CON 35",
     "date": "2027-08-05",
     "endDate": "2027-08-08",
@@ -363,7 +341,7 @@
     "featured": false
   },
   {
-    "id": 34,
+    "id": 32,
     "title": "USENIX Security '27",
     "date": "2027-08-11",
     "endDate": "2027-08-13",
@@ -374,7 +352,7 @@
     "featured": false
   },
   {
-    "id": 35,
+    "id": 33,
     "title": "IAPP P.S.R. + AI Governance Global 2027",
     "date": "2027-09-14",
     "endDate": "2027-09-17",
@@ -385,7 +363,7 @@
     "featured": false
   },
   {
-    "id": 36,
+    "id": 34,
     "title": "AGNTCon + MCPCon Europe 2027",
     "date": "2027-09-15",
     "endDate": "2027-09-16",
@@ -396,7 +374,7 @@
     "featured": false
   },
   {
-    "id": 37,
+    "id": 35,
     "title": "OWASP Global AppSec USA 2027",
     "date": "2027-09-20",
     "endDate": "2027-09-24",
@@ -407,7 +385,7 @@
     "featured": false
   },
   {
-    "id": 38,
+    "id": 36,
     "title": "SCCE AI & Compliance Conference — October 2027",
     "date": "2027-10-13",
     "endDate": "2027-10-13",
@@ -418,7 +396,7 @@
     "featured": false
   },
   {
-    "id": 39,
+    "id": 37,
     "title": "IAPP Europe Congress 2027",
     "date": "2027-11-15",
     "endDate": "2027-11-18",
@@ -429,7 +407,7 @@
     "featured": false
   },
   {
-    "id": 40,
+    "id": 38,
     "title": "IAPP ANZ Summit 2027",
     "date": "2027-12-07",
     "endDate": "2027-12-10",
