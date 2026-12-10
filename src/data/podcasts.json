@@ -3,15 +3,15 @@
     "id": 1,
     "title": "Latent Space: The AI Engineer Podcast",
     "host": "Latent Space",
-    "description": "Latest episode: [AINews] Nano Banana 3: Editability is All You Need. December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-    "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+    "description": "Latest episode: Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double. We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+    "link": "https://latent.space/p/decision-models-security/",
     "category": "AI Engineering",
     "image": "https://latent.space/og/228169dfc525ba8bee689d238592e47e35d7483e76d4fa80a3175618a3719786.jpg",
     "sourceUrl": "https://www.latent.space/podcast",
     "checkedAt": "2026-12-10",
     "imageKind": "source",
     "imageSource": "https://www.latent.space/podcast",
-    "latestEpisode": "[AINews] Nano Banana 3: Editability is All You Need"
+    "latestEpisode": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double"
   },
   {
     "id": 2,

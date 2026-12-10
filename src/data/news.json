@@ -1,6 +1,105 @@
 [
   {
     "id": 1,
+    "title": "Investing in San Francisco",
+    "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "date": "2026-12-10",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
+    "link": "https://openai.com/index/investing-in-san-francisco-housing",
+    "category": "AI News",
+    "imageKind": "source",
+    "imageSource": "https://openai.com/index/investing-in-san-francisco-housing"
+  },
+  {
+    "id": 2,
+    "title": "Honoring human rights defenders",
+    "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "date": "2026-12-10",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
+    "link": "https://openai.com/index/honoring-human-rights-defenders",
+    "category": "AI News",
+    "imageKind": "source",
+    "imageSource": "https://openai.com/index/honoring-human-rights-defenders"
+  },
+  {
+    "id": 187,
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "description": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+    "date": "2026-12-10",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+    "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+  },
+  {
+    "id": 188,
+    "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+    "description": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+    "date": "2026-12-10",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/1sunflower.jpeg?resize=1081,1200",
+    "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+  },
+  {
+    "id": 189,
+    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+    "description": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+    "date": "2026-12-10",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
+    "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+  },
+  {
+    "id": 190,
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "description": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+    "date": "2026-12-10",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
+    "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+  },
+  {
+    "id": 191,
+    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+    "description": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+    "date": "2026-12-10",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/11_16x9.jpg?resize=1200,675",
+    "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+  },
+  {
+    "id": 202,
+    "title": "The Download: An AI doomsday forecast and the end of gas stations",
+    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if",
+    "date": "2026-12-10",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
+    "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+    "category": "AI Research",
+    "imageKind": "source",
+    "imageSource": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
+  },
+  {
+    "id": 208,
+    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+    "description": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help",
+    "date": "2026-12-10",
+    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-1680x945.png",
+    "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+    "category": "AI Hardware",
+    "imageKind": "source",
+    "imageSource": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
+  },
+  {
+    "id": 3,
     "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
     "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
     "date": "2026-12-09",
@@ -11,7 +110,7 @@
     "imageSource": "https://openai.com/index/violence-interventions-in-chatgpt"
   },
   {
-    "id": 2,
+    "id": 4,
     "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
     "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
     "date": "2026-12-09",
@@ -22,7 +121,7 @@
     "imageSource": "https://openai.com/index/mazda-openai-automotive-design-astra"
   },
   {
-    "id": 3,
+    "id": 5,
     "title": "How much water and electricity does AI use?",
     "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
     "date": "2026-12-09",
@@ -33,7 +132,7 @@
     "imageSource": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
   },
   {
-    "id": 185,
+    "id": 192,
     "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
     "description": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
     "date": "2026-12-09",
@@ -44,7 +143,7 @@
     "imageSource": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
   },
   {
-    "id": 186,
+    "id": 193,
     "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
     "description": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
     "date": "2026-12-09",
@@ -55,7 +154,7 @@
     "imageSource": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
   },
   {
-    "id": 187,
+    "id": 194,
     "title": "AI’s Jevons paradox may be losing steam",
     "description": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
     "date": "2026-12-09",
@@ -64,104 +163,5 @@
     "category": "AI Industry",
     "imageKind": "source",
     "imageSource": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
-  },
-  {
-    "id": 188,
-    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-    "description": "Anthropic is also releasing a curated page of public artifacts.",
-    "date": "2026-12-09",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
-    "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
-  },
-  {
-    "id": 189,
-    "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-    "description": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to",
-    "date": "2026-12-09",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
-    "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
-  },
-  {
-    "id": 190,
-    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-    "description": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-    "date": "2026-12-09",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
-    "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
-  },
-  {
-    "id": 191,
-    "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-    "description": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-    "date": "2026-12-09",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/hercules-founders.jpg?resize=1200,800",
-    "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
-  },
-  {
-    "id": 192,
-    "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-    "description": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
-    "date": "2026-12-09",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1022316902.jpg?resize=1200,675",
-    "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/"
-  },
-  {
-    "id": 193,
-    "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-    "description": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-    "date": "2026-12-09",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/agentphone.png?resize=1200,630",
-    "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
-  },
-  {
-    "id": 194,
-    "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-    "description": "Google has launched its own breed of cute little AI helpers.",
-    "date": "2026-12-09",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752",
-    "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/"
-  },
-  {
-    "id": 195,
-    "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-    "description": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-    "date": "2026-12-09",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?resize=1200,675",
-    "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
-  },
-  {
-    "id": 196,
-    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-    "description": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans",
-    "date": "2026-12-09",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874",
-    "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
   }
 ]

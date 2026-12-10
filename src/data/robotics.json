@@ -12,17 +12,6 @@
   },
   {
     "id": 4,
-    "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-    "description": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans",
-    "date": "2026-12-09",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Reflection-Robotics-Founders-1.jpg?resize=1200,874",
-    "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
-  },
-  {
-    "id": 5,
     "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
     "description": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately",
     "date": "2026-12-08",
@@ -33,7 +22,7 @@
     "imageSource": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/"
   },
   {
-    "id": 10,
+    "id": 8,
     "title": "Russia Wants to Protect Its Data Centers From Drone Attacks",
     "description": "In October, a wave of Ukrainian drone strikes hit five Russian data centers in five regions, disrupting operations and forcing two of internet giant Yandex’s facilities offline. Now Russia is reportedly embarking on a campaign",
     "date": "2026-12-08",
@@ -44,7 +33,7 @@
     "imageSource": "https://spectrum.ieee.org/russian-data-centers-drone-attacks"
   },
   {
-    "id": 6,
+    "id": 5,
     "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
     "description": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics",
     "date": "2026-12-07",
@@ -55,7 +44,7 @@
     "imageSource": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/"
   },
   {
-    "id": 11,
+    "id": 9,
     "title": "The Ups and Downs of Robot Sounds",
     "description": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds),",
     "date": "2026-12-05",
@@ -66,7 +55,7 @@
     "imageSource": "https://spectrum.ieee.org/robot-sounds"
   },
   {
-    "id": 12,
+    "id": 10,
     "title": "Video Friday: The Robot You’ll Want to Hug",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-12-04",
@@ -77,7 +66,7 @@
     "imageSource": "https://spectrum.ieee.org/video-friday-general-purpose-robot"
   },
   {
-    "id": 7,
+    "id": 6,
     "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
     "description": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for",
     "date": "2026-12-02",
@@ -88,7 +77,7 @@
     "imageSource": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
   },
   {
-    "id": 8,
+    "id": 7,
     "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
     "description": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific",
     "date": "2026-12-01",
@@ -99,18 +88,7 @@
     "imageSource": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
   },
   {
-    "id": 9,
-    "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-    "description": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks.",
-    "date": "2026-12-01",
-    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1-1680x945.jpg",
-    "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-    "category": "AI Hardware",
-    "imageKind": "source",
-    "imageSource": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
-  },
-  {
-    "id": 13,
+    "id": 11,
     "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
     "description": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans",
     "date": "2026-11-25",
@@ -121,7 +99,7 @@
     "imageSource": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots"
   },
   {
-    "id": 14,
+    "id": 12,
     "title": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
     "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
     "date": "2026-11-20",
@@ -132,7 +110,7 @@
     "imageSource": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor"
   },
   {
-    "id": 15,
+    "id": 13,
     "title": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
     "description": "I am practicing brain surgery on a patient lying 6 meters away, out of my sight and reach. I press a foot pedal, activating the controller in my hand, and carefully steer a thin flexible",
     "date": "2026-11-16",
@@ -143,7 +121,7 @@
     "imageSource": "https://spectrum.ieee.org/telesurgery-stroke"
   },
   {
-    "id": 16,
+    "id": 14,
     "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
     "description": "This article is brought to you by VicOne . VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem.",
     "date": "2026-11-16",
@@ -154,7 +132,7 @@
     "imageSource": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security"
   },
   {
-    "id": 17,
+    "id": 15,
     "title": "Why Skydio Built a Lopsided Drone",
     "description": "Skydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made , this is a company that makes very cool",
     "date": "2026-11-15",
@@ -163,5 +141,27 @@
     "category": "Robotics",
     "imageKind": "source",
     "imageSource": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone"
+  },
+  {
+    "id": 16,
+    "title": "Video Friday: NASA PROMISEs a New Moon Rover",
+    "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
+    "date": "2026-11-13",
+    "image": "https://spectrum.ieee.org/media-library/image.png?id=68673117&width=1200&height=600&coordinates=0%2C120%2C0%2C120",
+    "link": "https://spectrum.ieee.org/video-friday-moon-rover-promise",
+    "category": "Robotics",
+    "imageKind": "source",
+    "imageSource": "https://spectrum.ieee.org/video-friday-moon-rover-promise"
+  },
+  {
+    "id": 1,
+    "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+    "description": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+    "date": "2026-11-09",
+    "image": "https://lh3.googleusercontent.com/F1CrVEYRb8lJOyyxGgcyow-Td1de-nkp7K8MZrhjrKPANJUc0EYB754Ninn-Yrppjdb54nolOWo6Rk8iDaRNuixWwLaEKc0K9ImGooxen9fj9IOh=w1200-h630-n-nu-rw",
+    "link": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+    "category": "AI Research",
+    "imageKind": "source",
+    "imageSource": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
   }
 ]
