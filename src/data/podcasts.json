@@ -3,15 +3,15 @@
     "id": 1,
     "title": "Latent Space: The AI Engineer Podcast",
     "host": "Latent Space",
-    "description": "Latest episode: ⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify. What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result.",
-    "link": "https://latent.space/p/apify/",
+    "description": "Latest episode: [AINews] Nano Banana 3: Editability is All You Need. December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+    "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
     "category": "AI Engineering",
     "image": "https://latent.space/og/228169dfc525ba8bee689d238592e47e35d7483e76d4fa80a3175618a3719786.jpg",
     "sourceUrl": "https://www.latent.space/podcast",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "imageKind": "source",
     "imageSource": "https://www.latent.space/podcast",
-    "latestEpisode": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify"
+    "latestEpisode": "[AINews] Nano Banana 3: Editability is All You Need"
   },
   {
     "id": 2,
@@ -33,7 +33,7 @@
     "category": "Applied AI",
     "image": "https://practicalai.show/brand/social-card.png",
     "sourceUrl": "https://practicalai.show/",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "imageKind": "source",
     "logoIcon": "https://www.google.com/s2/favicons?domain=practicalai.show&sz=128",
     "imageSource": "https://practicalai.show/"
@@ -47,7 +47,7 @@
     "category": "AI Innovation",
     "image": "https://www.nvidia.com/content/dam/en-zz/Solutions/ai-podcast/ai-podcast-og.jpg",
     "sourceUrl": "https://ai-podcast.nvidia.com/",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-10",
     "imageKind": "source",
     "imageSource": "https://ai-podcast.nvidia.com/"
   }
