@@ -1,5 +1,5 @@
 {
-  "runDate": "2026-12-10",
+  "runDate": "2026-12-11",
   "sections": {
     "news": {
       "status": "updated",
@@ -19,7 +19,7 @@
     },
     "events": {
       "status": "updated",
-      "entries": 38
+      "entries": 37
     },
     "products": {
       "status": "updated",
@@ -28,8 +28,8 @@
     },
     "companies": {
       "status": "updated",
-      "checked": 11,
-      "retained": 1
+      "checked": 10,
+      "retained": 2
     },
     "startups": {
       "status": "updated",
@@ -48,8 +48,8 @@
     },
     "websites": {
       "status": "updated",
-      "checked": 6,
-      "retained": 4
+      "checked": 5,
+      "retained": 5
     },
     "resources": {
       "status": "updated",
