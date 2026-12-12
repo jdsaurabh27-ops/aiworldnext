@@ -1,5 +1,5 @@
 {
-  "runDate": "2026-12-11",
+  "runDate": "2026-12-12",
   "sections": {
     "news": {
       "status": "updated",
@@ -19,7 +19,7 @@
     },
     "events": {
       "status": "updated",
-      "entries": 37
+      "entries": 32
     },
     "products": {
       "status": "updated",
