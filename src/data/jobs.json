@@ -1,5 +1,18 @@
 [
   {
+    "id": 988,
+    "title": "Machine Learning Engineer",
+    "description": "Machine Learning Engineer at Bosch Group. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000166828438",
+    "company": "Bosch Group",
+    "location": "bengaluru, India",
+    "salary": "Not specified",
+    "date": "2026-12-13",
+    "category": "Machine Learning & Data Science",
+    "imageKind": "placeholder"
+  },
+  {
     "id": 261,
     "title": "Machine Learning Engineer L2",
     "description": "Machine Learning Engineer L2 at Twilio. Open the official application link to review the requirements.",
@@ -56,9 +69,9 @@
     "title": "Evergreen - AI Engineer, AI FDE",
     "description": "Evergreen - AI Engineer, AI FDE at Databricks. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
-    "link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
+    "link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
     "company": "Databricks",
-    "location": "Bengaluru, India",
+    "location": "Mumbai, India",
     "salary": "Not specified",
     "date": "2026-12-11",
     "category": "AI Engineering",
@@ -69,9 +82,9 @@
     "title": "Evergreen - AI Engineer, AI FDE",
     "description": "Evergreen - AI Engineer, AI FDE at Databricks. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
-    "link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002",
+    "link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002",
     "company": "Databricks",
-    "location": "Mumbai, India",
+    "location": "Bengaluru, India",
     "salary": "Not specified",
     "date": "2026-12-11",
     "category": "AI Engineering",
@@ -169,7 +182,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 988,
+    "id": 989,
     "title": "Lead Embedded Deep Learning Engineer",
     "description": "Lead Embedded Deep Learning Engineer at Bosch Group. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -182,13 +195,13 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 130,
+    "id": 131,
     "title": "Staff Machine Learning Engineer (Credit International ML)",
     "description": "Staff Machine Learning Engineer (Credit International ML) at Affirm. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
-    "link": "https://job-boards.greenhouse.io/affirm/jobs/8231491003",
+    "link": "https://job-boards.greenhouse.io/affirm/jobs/8231488003",
     "company": "Affirm",
-    "location": "Remote UK",
+    "location": "Remote Spain",
     "salary": "Not specified",
     "date": "2026-12-10",
     "category": "Machine Learning & Data Science",
@@ -199,9 +212,9 @@
     "title": "Staff Machine Learning Engineer (Credit International ML)",
     "description": "Staff Machine Learning Engineer (Credit International ML) at Affirm. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
-    "link": "https://job-boards.greenhouse.io/affirm/jobs/8231488003",
+    "link": "https://job-boards.greenhouse.io/affirm/jobs/8231491003",
     "company": "Affirm",
-    "location": "Remote Spain",
+    "location": "Remote UK",
     "salary": "Not specified",
     "date": "2026-12-10",
     "category": "Machine Learning & Data Science",
@@ -394,9 +407,9 @@
     "title": "Machine Learning Tracking Engineer",
     "description": "Machine Learning Tracking Engineer at Anduril. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
-    "link": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
+    "link": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
     "company": "Anduril",
-    "location": "Waltham, Massachusetts, United States",
+    "location": "Broomfield, Colorado, United States",
     "salary": "Not specified",
     "date": "2026-12-09",
     "category": "Machine Learning & Data Science",
@@ -407,20 +420,7 @@
     "title": "Machine Learning Tracking Engineer",
     "description": "Machine Learning Tracking Engineer at Anduril. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
-    "link": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
-    "company": "Anduril",
-    "location": "Broomfield, Colorado, United States",
-    "salary": "Not specified",
-    "date": "2026-12-09",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 381,
-    "title": "Senior Machine Learning Tracking Engineer",
-    "description": "Senior Machine Learning Tracking Engineer at Anduril. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007",
+    "link": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
     "company": "Anduril",
     "location": "Waltham, Massachusetts, United States",
     "salary": "Not specified",
@@ -429,7 +429,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 382,
+    "id": 381,
     "title": "Senior Machine Learning Tracking Engineer",
     "description": "Senior Machine Learning Tracking Engineer at Anduril. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -442,13 +442,26 @@
     "imageKind": "placeholder"
   },
   {
+    "id": 382,
+    "title": "Senior Machine Learning Tracking Engineer",
+    "description": "Senior Machine Learning Tracking Engineer at Anduril. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007",
+    "company": "Anduril",
+    "location": "Waltham, Massachusetts, United States",
+    "salary": "Not specified",
+    "date": "2026-12-09",
+    "category": "Machine Learning & Data Science",
+    "imageKind": "placeholder"
+  },
+  {
     "id": 476,
     "title": "Senior Machine Learning Engineer",
     "description": "Senior Machine Learning Engineer at Mozilla. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
-    "link": "https://job-boards.greenhouse.io/mozilla/jobs/8462997",
+    "link": "https://job-boards.greenhouse.io/mozilla/jobs/8471779",
     "company": "Mozilla",
-    "location": "Remote US",
+    "location": "Remote Canada",
     "salary": "Not specified",
     "date": "2026-12-09",
     "category": "Machine Learning & Data Science",
@@ -459,9 +472,9 @@
     "title": "Senior Machine Learning Engineer",
     "description": "Senior Machine Learning Engineer at Mozilla. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
-    "link": "https://job-boards.greenhouse.io/mozilla/jobs/8471779",
+    "link": "https://job-boards.greenhouse.io/mozilla/jobs/8462997",
     "company": "Mozilla",
-    "location": "Remote Canada",
+    "location": "Remote US",
     "salary": "Not specified",
     "date": "2026-12-09",
     "category": "Machine Learning & Data Science",
@@ -572,7 +585,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 989,
+    "id": 990,
     "title": "AI Research Scientist- Robotic Learning",
     "description": "AI Research Scientist- Robotic Learning at Bosch Group. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -585,7 +598,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 990,
+    "id": 991,
     "title": "AI Engineer Intern (6-month fulltime Internship)",
     "description": "AI Engineer Intern (6-month fulltime Internship) at Bosch Group. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -702,7 +715,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 991,
+    "id": 992,
     "title": "Senior AI Engineer",
     "description": "Senior AI Engineer at Delivery Hero. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -767,7 +780,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 992,
+    "id": 993,
     "title": "Regional Head of MFCs (Micro Fulfillment Centers)",
     "description": "Regional Head of MFCs (Micro Fulfillment Centers) at Delivery Hero. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -1105,7 +1118,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 993,
+    "id": 994,
     "title": "Associate, Fulfillment",
     "description": "Associate, Fulfillment at Delivery Hero. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -1261,7 +1274,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 994,
+    "id": 995,
     "title": "Senior Data Scientist - (Global Search, Consumer)",
     "description": "Senior Data Scientist - (Global Search, Consumer) at Delivery Hero. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -1283,19 +1296,6 @@
     "location": "Tel Aviv",
     "salary": "Not specified",
     "date": "2026-11-29",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 147,
-    "title": "Data Scientist, Enterprise Analytics",
-    "description": "Data Scientist, Enterprise Analytics at GitLab. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://job-boards.greenhouse.io/gitlab/jobs/8963786002",
-    "company": "GitLab",
-    "location": "Remote, United Kingdom",
-    "salary": "Not specified",
-    "date": "2026-11-27",
     "category": "Machine Learning & Data Science",
     "imageKind": "placeholder"
   }
