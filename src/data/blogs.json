@@ -1,10 +1,23 @@
 [
   {
+    "id": 59,
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-12-14",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+    "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+  },
+  {
     "id": 1,
     "title": "Easing power grid congestion",
     "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
     "date": "2026-12-11",
-    "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw",
+    "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
     "category": "AI Research",
     "author": "Google DeepMind",
@@ -13,7 +26,7 @@
     "imageSource": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
   },
   {
-    "id": 59,
+    "id": 60,
     "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-11",
@@ -26,7 +39,7 @@
     "imageSource": "https://huggingface.co/blog/training-swarms-part-2"
   },
   {
-    "id": 60,
+    "id": 61,
     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-11",
@@ -65,7 +78,7 @@
     "imageSource": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
   },
   {
-    "id": 61,
+    "id": 62,
     "title": "The Open Data Behind Nemotron Models",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-10",
@@ -78,7 +91,7 @@
     "imageSource": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
   },
   {
-    "id": 62,
+    "id": 63,
     "title": "Training the next Olmo with Google Cloud TPUs",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-10",
@@ -91,7 +104,7 @@
     "imageSource": "https://huggingface.co/blog/allenai/google-cloud-neurips"
   },
   {
-    "id": 63,
+    "id": 64,
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-10",
@@ -104,7 +117,7 @@
     "imageSource": "https://huggingface.co/blog/qvac/transcribepsy2"
   },
   {
-    "id": 64,
+    "id": 65,
     "title": "Phonon TTS now speaks 15 languages",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-10",
@@ -117,7 +130,7 @@
     "imageSource": "https://huggingface.co/blog/phonon-15-languages"
   },
   {
-    "id": 65,
+    "id": 66,
     "title": "Accelerating Color’s beta development with open models",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-10",
@@ -130,7 +143,7 @@
     "imageSource": "https://huggingface.co/blog/color-speech"
   },
   {
-    "id": 66,
+    "id": 67,
     "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-10",
@@ -143,7 +156,7 @@
     "imageSource": "https://huggingface.co/blog/evaleval-eu-ai-office"
   },
   {
-    "id": 67,
+    "id": 68,
     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-09",
@@ -154,19 +167,6 @@
     "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
     "imageKind": "source",
     "imageSource": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
-  },
-  {
-    "id": 68,
-    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-09",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
-    "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
   },
   {
     "id": 69,

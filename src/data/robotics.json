@@ -11,6 +11,17 @@
     "imageSource": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
   },
   {
+    "id": 7,
+    "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+    "description": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send",
+    "date": "2026-12-11",
+    "image": "https://spectrum.ieee.org/media-library/image.png?id=68906533&width=1200&height=600&coordinates=0%2C60%2C0%2C60",
+    "link": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+    "category": "Robotics",
+    "imageKind": "source",
+    "imageSource": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo"
+  },
+  {
     "id": 4,
     "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
     "description": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately",
@@ -75,17 +86,6 @@
     "category": "AI Hardware",
     "imageKind": "source",
     "imageSource": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
-  },
-  {
-    "id": 7,
-    "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-    "description": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific",
-    "date": "2026-12-01",
-    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/jarmoluk-laboratory-2815641-1.jpg",
-    "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-    "category": "AI Hardware",
-    "imageKind": "source",
-    "imageSource": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
   },
   {
     "id": 11,
