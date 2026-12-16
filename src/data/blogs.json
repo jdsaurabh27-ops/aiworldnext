@@ -1,6 +1,45 @@
 [
   {
     "id": 1,
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "description": "Read the original report from Google DeepMind.",
+    "date": "2026-12-16",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "category": "AI Research",
+    "author": "Google DeepMind",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+  },
+  {
+    "id": 63,
+    "title": "Hugging Face Memo Series",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-12-16",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
+    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+  },
+  {
+    "id": 64,
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-12-16",
+    "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
+    "link": "https://huggingface.co/blog/tokenizers-v1-release",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/tokenizers-v1-release"
+  },
+  {
+    "id": 2,
     "title": "Lyria 4: Evolving music generation into co-production",
     "description": "Read the original report from Google DeepMind.",
     "date": "2026-12-15",
@@ -13,7 +52,7 @@
     "imageSource": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "How Gemini 4 is helping scientists accelerate their research",
     "description": "Read the original report from Google DeepMind.",
     "date": "2026-12-15",
@@ -26,7 +65,7 @@
     "imageSource": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Gemini Decision 2: A frontier decision model",
     "description": "Read the original report from Google DeepMind.",
     "date": "2026-12-15",
@@ -39,7 +78,7 @@
     "imageSource": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
   },
   {
-    "id": 62,
+    "id": 65,
     "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-15",
@@ -52,7 +91,7 @@
     "imageSource": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
   },
   {
-    "id": 63,
+    "id": 66,
     "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-15",
@@ -65,7 +104,7 @@
     "imageSource": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
   },
   {
-    "id": 64,
+    "id": 67,
     "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-15",
@@ -78,7 +117,7 @@
     "imageSource": "https://huggingface.co/blog/ibm-research/rad-tfm"
   },
   {
-    "id": 65,
+    "id": 68,
     "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-15",
@@ -91,7 +130,7 @@
     "imageSource": "https://huggingface.co/blog/diffusersjs"
   },
   {
-    "id": 66,
+    "id": 69,
     "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-15",
@@ -104,11 +143,11 @@
     "imageSource": "https://huggingface.co/blog/phonon-small"
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "Easing power grid congestion",
     "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
     "date": "2026-12-11",
-    "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+    "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w1200-h630-n-nu-rw",
     "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
     "category": "AI Research",
     "author": "Google DeepMind",
@@ -117,7 +156,7 @@
     "imageSource": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
   },
   {
-    "id": 67,
+    "id": 70,
     "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-11",
@@ -130,7 +169,7 @@
     "imageSource": "https://huggingface.co/blog/training-swarms-part-2"
   },
   {
-    "id": 68,
+    "id": 71,
     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-11",
@@ -143,7 +182,7 @@
     "imageSource": "https://huggingface.co/blog/hf-s3ream"
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "Accurate, robust transcription for real-world audio",
     "description": "Read the original report from Google DeepMind.",
     "date": "2026-12-10",
@@ -154,44 +193,5 @@
     "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
     "imageKind": "source",
     "imageSource": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
-  },
-  {
-    "id": 6,
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-    "date": "2026-12-10",
-    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
-    "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "category": "AI Research",
-    "author": "Google DeepMind",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-  },
-  {
-    "id": 69,
-    "title": "Training the next Olmo with Google Cloud TPUs",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-10",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
-    "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/allenai/google-cloud-neurips"
-  },
-  {
-    "id": 70,
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-10",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
-    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/qvac/transcribepsy2"
   }
 ]
