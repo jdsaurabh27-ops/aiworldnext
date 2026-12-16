@@ -1,19 +1,110 @@
 [
   {
-    "id": 59,
-    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "id": 1,
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "description": "Read the original report from Google DeepMind.",
+    "date": "2026-12-15",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "category": "AI Research",
+    "author": "Google DeepMind",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+  },
+  {
+    "id": 2,
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "description": "Read the original report from Google DeepMind.",
+    "date": "2026-12-15",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
+    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "category": "AI Research",
+    "author": "Google DeepMind",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+  },
+  {
+    "id": 3,
+    "title": "Gemini Decision 2: A frontier decision model",
+    "description": "Read the original report from Google DeepMind.",
+    "date": "2026-12-15",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+    "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "category": "AI Research",
+    "author": "Google DeepMind",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+  },
+  {
+    "id": 62,
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
     "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-14",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
-    "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "date": "2026-12-15",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
+    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
     "category": "AI Tools & Research",
     "author": "Hugging Face",
     "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
     "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+    "imageSource": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
   },
   {
-    "id": 1,
+    "id": 63,
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-12-15",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+  },
+  {
+    "id": 64,
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-12-15",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif",
+    "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/ibm-research/rad-tfm"
+  },
+  {
+    "id": 65,
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-12-15",
+    "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
+    "link": "https://huggingface.co/blog/diffusersjs",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/diffusersjs"
+  },
+  {
+    "id": 66,
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-12-15",
+    "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
+    "link": "https://huggingface.co/blog/phonon-small",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/phonon-small"
+  },
+  {
+    "id": 4,
     "title": "Easing power grid congestion",
     "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
     "date": "2026-12-11",
@@ -26,7 +117,7 @@
     "imageSource": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
   },
   {
-    "id": 60,
+    "id": 67,
     "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-11",
@@ -39,7 +130,7 @@
     "imageSource": "https://huggingface.co/blog/training-swarms-part-2"
   },
   {
-    "id": 61,
+    "id": 68,
     "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-11",
@@ -52,7 +143,7 @@
     "imageSource": "https://huggingface.co/blog/hf-s3ream"
   },
   {
-    "id": 2,
+    "id": 5,
     "title": "Accurate, robust transcription for real-world audio",
     "description": "Read the original report from Google DeepMind.",
     "date": "2026-12-10",
@@ -65,11 +156,11 @@
     "imageSource": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
   },
   {
-    "id": 3,
+    "id": 6,
     "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
     "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
     "date": "2026-12-10",
-    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w1200-h630-n-nu-rw",
+    "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
     "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
     "category": "AI Research",
     "author": "Google DeepMind",
@@ -78,20 +169,7 @@
     "imageSource": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
   },
   {
-    "id": 62,
-    "title": "The Open Data Behind Nemotron Models",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-10",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
-    "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
-  },
-  {
-    "id": 63,
+    "id": 69,
     "title": "Training the next Olmo with Google Cloud TPUs",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-10",
@@ -104,7 +182,7 @@
     "imageSource": "https://huggingface.co/blog/allenai/google-cloud-neurips"
   },
   {
-    "id": 64,
+    "id": 70,
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-10",
@@ -115,83 +193,5 @@
     "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
     "imageKind": "source",
     "imageSource": "https://huggingface.co/blog/qvac/transcribepsy2"
-  },
-  {
-    "id": 65,
-    "title": "Phonon TTS now speaks 15 languages",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-10",
-    "image": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png",
-    "link": "https://huggingface.co/blog/phonon-15-languages",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/phonon-15-languages"
-  },
-  {
-    "id": 66,
-    "title": "Accelerating Color’s beta development with open models",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-10",
-    "image": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
-    "link": "https://huggingface.co/blog/color-speech",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/color-speech"
-  },
-  {
-    "id": 67,
-    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-10",
-    "image": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png",
-    "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/evaleval-eu-ai-office"
-  },
-  {
-    "id": 68,
-    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-09",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
-    "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
-  },
-  {
-    "id": 69,
-    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-09",
-    "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
-    "link": "https://huggingface.co/blog/recall-eval",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/recall-eval"
-  },
-  {
-    "id": 4,
-    "title": "Nano Banana 3 brings precise creative control to your images",
-    "description": "Read the original report from Google DeepMind.",
-    "date": "2026-12-08",
-    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
-    "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-    "category": "AI Research",
-    "author": "Google DeepMind",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
   }
 ]

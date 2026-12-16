@@ -3,15 +3,15 @@
     "id": 1,
     "title": "Latent Space: The AI Engineer Podcast",
     "host": "Latent Space",
-    "description": "Latest episode: [AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use. December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
-    "link": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+    "description": "Latest episode: [AINews] GPT-6.3 Unshreds Paper and Shreds Minds. December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+    "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
     "category": "AI Engineering",
     "image": "https://latent.space/og/228169dfc525ba8bee689d238592e47e35d7483e76d4fa80a3175618a3719786.jpg",
     "sourceUrl": "https://www.latent.space/podcast",
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-16",
     "imageKind": "source",
     "imageSource": "https://www.latent.space/podcast",
-    "latestEpisode": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use"
+    "latestEpisode": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds"
   },
   {
     "id": 2,
@@ -33,7 +33,7 @@
     "category": "Applied AI",
     "image": "https://practicalai.show/brand/social-card.png",
     "sourceUrl": "https://practicalai.show/",
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-16",
     "imageKind": "source",
     "logoIcon": "https://www.google.com/s2/favicons?domain=practicalai.show&sz=128",
     "imageSource": "https://practicalai.show/"
@@ -47,7 +47,7 @@
     "category": "AI Innovation",
     "image": "https://www.nvidia.com/content/dam/en-zz/Solutions/ai-podcast/ai-podcast-og.jpg",
     "sourceUrl": "https://ai-podcast.nvidia.com/",
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-16",
     "imageKind": "source",
     "imageSource": "https://ai-podcast.nvidia.com/"
   }
