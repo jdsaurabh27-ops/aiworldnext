@@ -1,6 +1,28 @@
 [
   {
-    "id": 190,
+    "id": 1,
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "date": "2026-12-17",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "category": "AI News",
+    "imageKind": "source",
+    "imageSource": "https://openai.com/business/customer-stories/perfectted"
+  },
+  {
+    "id": 191,
+    "title": "How Higgsfield built a fast-growing business around AI video",
+    "description": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+    "date": "2026-12-17",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/08/GettyImages-2259021916.jpg?w=1024",
+    "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
+  },
+  {
+    "id": 192,
     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
     "description": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
     "date": "2026-12-17",
@@ -11,7 +33,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
   },
   {
-    "id": 191,
+    "id": 193,
     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
     "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
     "date": "2026-12-17",
@@ -22,7 +44,18 @@
     "imageSource": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
   },
   {
-    "id": 1,
+    "id": 205,
+    "title": "These 10 charts show what changed in AI in 2026",
+    "description": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time,",
+    "date": "2026-12-17",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+    "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "category": "AI Research",
+    "imageKind": "source",
+    "imageSource": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+  },
+  {
+    "id": 2,
     "title": "How Deutsche Telekom turns conversation into connection",
     "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
     "date": "2026-12-16",
@@ -33,9 +66,9 @@
     "imageSource": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
   },
   {
-    "id": 192,
+    "id": 194,
     "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "description": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "description": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
     "date": "2026-12-16",
     "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
     "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
@@ -44,7 +77,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
   },
   {
-    "id": 193,
+    "id": 195,
     "title": "Muse arrives on Meta AI glasses in the US",
     "description": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
     "date": "2026-12-16",
@@ -55,7 +88,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
   },
   {
-    "id": 194,
+    "id": 196,
     "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
     "description": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
     "date": "2026-12-16",
@@ -66,7 +99,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
   },
   {
-    "id": 195,
+    "id": 197,
     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
     "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
     "date": "2026-12-16",
@@ -77,7 +110,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
   },
   {
-    "id": 196,
+    "id": 198,
     "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
     "description": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
     "date": "2026-12-16",
@@ -88,7 +121,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
   },
   {
-    "id": 197,
+    "id": 199,
     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
     "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
     "date": "2026-12-16",
@@ -99,7 +132,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
   },
   {
-    "id": 204,
+    "id": 206,
     "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
     "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The",
     "date": "2026-12-16",
@@ -110,7 +143,7 @@
     "imageSource": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
   },
   {
-    "id": 205,
+    "id": 207,
     "title": "Modernizing enterprise infrastructure for AI",
     "description": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy,",
     "date": "2026-12-16",
@@ -121,7 +154,7 @@
     "imageSource": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   },
   {
-    "id": 206,
+    "id": 208,
     "title": "Making data security an advantage in the AI era",
     "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates,",
     "date": "2026-12-16",
@@ -130,38 +163,5 @@
     "category": "AI Research",
     "imageKind": "source",
     "imageSource": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
-  },
-  {
-    "id": 207,
-    "title": "Introducing AI @ Work",
-    "description": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug",
-    "date": "2026-12-16",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/MITTR-AI-at-Work-Social-Thumbnail-Soft-Mesh-Landscape-1920x1080-Square.png?resize=1200,600",
-    "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-    "category": "AI Research",
-    "imageKind": "source",
-    "imageSource": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
-  },
-  {
-    "id": 2,
-    "title": "Dynamic Weird Machine Programming",
-    "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-    "date": "2026-12-15",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
-    "link": "https://openai.com/index/dynamic-weird-machine-programming",
-    "category": "AI News",
-    "imageKind": "source",
-    "imageSource": "https://openai.com/index/dynamic-weird-machine-programming"
-  },
-  {
-    "id": 3,
-    "title": "The judgement bubble",
-    "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-    "date": "2026-12-15",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
-    "link": "https://openai.com/index/the-judgement-bubble",
-    "category": "AI News",
-    "imageKind": "source",
-    "imageSource": "https://openai.com/index/the-judgement-bubble"
   }
 ]
