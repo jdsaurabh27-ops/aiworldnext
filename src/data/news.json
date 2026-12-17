@@ -1,5 +1,27 @@
 [
   {
+    "id": 190,
+    "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+    "description": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+    "date": "2026-12-17",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+    "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+  },
+  {
+    "id": 191,
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+    "date": "2026-12-17",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+  },
+  {
     "id": 1,
     "title": "How Deutsche Telekom turns conversation into connection",
     "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
@@ -12,6 +34,28 @@
   },
   {
     "id": 192,
+    "title": "State AGs say they don’t need new laws to rein in frontier AI",
+    "description": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+    "date": "2026-12-16",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
+    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+  },
+  {
+    "id": 193,
+    "title": "Muse arrives on Meta AI glasses in the US",
+    "description": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+    "date": "2026-12-16",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653",
+    "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"
+  },
+  {
+    "id": 194,
     "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
     "description": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
     "date": "2026-12-16",
@@ -22,7 +66,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
   },
   {
-    "id": 193,
+    "id": 195,
     "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
     "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
     "date": "2026-12-16",
@@ -33,7 +77,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
   },
   {
-    "id": 194,
+    "id": 196,
     "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
     "description": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
     "date": "2026-12-16",
@@ -44,7 +88,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
   },
   {
-    "id": 195,
+    "id": 197,
     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
     "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
     "date": "2026-12-16",
@@ -55,7 +99,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
   },
   {
-    "id": 206,
+    "id": 204,
     "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
     "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The",
     "date": "2026-12-16",
@@ -66,7 +110,7 @@
     "imageSource": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
   },
   {
-    "id": 207,
+    "id": 205,
     "title": "Modernizing enterprise infrastructure for AI",
     "description": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy,",
     "date": "2026-12-16",
@@ -77,7 +121,7 @@
     "imageSource": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
   },
   {
-    "id": 208,
+    "id": 206,
     "title": "Making data security an advantage in the AI era",
     "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates,",
     "date": "2026-12-16",
@@ -88,7 +132,7 @@
     "imageSource": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
   },
   {
-    "id": 209,
+    "id": 207,
     "title": "Introducing AI @ Work",
     "description": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug",
     "date": "2026-12-16",
@@ -119,49 +163,5 @@
     "category": "AI News",
     "imageKind": "source",
     "imageSource": "https://openai.com/index/the-judgement-bubble"
-  },
-  {
-    "id": 4,
-    "title": "AI use is accelerating. So is the gap between companies.",
-    "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-    "date": "2026-12-15",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/6fxNSk4ecVDGBNzgE87Q96/c93ce5d7c13c3070617e7dd4626da8c6/ai-use-is-accelerating-social-violet.png?w=1600&h=900&fit=fill",
-    "link": "https://openai.com/index/enterprise-ai-in-2027",
-    "category": "AI News",
-    "imageKind": "source",
-    "imageSource": "https://openai.com/index/enterprise-ai-in-2027"
-  },
-  {
-    "id": 5,
-    "title": "How Meesho lets AI clear low-risk pull requests",
-    "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-    "date": "2026-12-15",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
-    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "category": "AI News",
-    "imageKind": "source",
-    "imageSource": "https://openai.com/business/customer-stories/meesho-code-review-codex"
-  },
-  {
-    "id": 196,
-    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-    "description": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-    "date": "2026-12-15",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
-    "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
-  },
-  {
-    "id": 197,
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "description": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-    "date": "2026-12-15",
-    "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
-    "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
   }
 ]
