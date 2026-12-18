@@ -1,6 +1,19 @@
 [
   {
     "id": 64,
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "description": "Read the original report from Hugging Face.",
+    "date": "2026-12-17",
+    "image": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
+    "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "category": "AI Tools & Research",
+    "author": "Hugging Face",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+  },
+  {
+    "id": 65,
     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-17",
@@ -13,7 +26,7 @@
     "imageSource": "https://huggingface.co/blog/allenai/molmo3-vllm"
   },
   {
-    "id": 65,
+    "id": 66,
     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-17",
@@ -26,7 +39,7 @@
     "imageSource": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
   },
   {
-    "id": 66,
+    "id": 67,
     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-17",
@@ -39,7 +52,7 @@
     "imageSource": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
   },
   {
-    "id": 67,
+    "id": 68,
     "title": "SmolSwarm: learning to collaborate through self-distillation",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-17",
@@ -78,7 +91,7 @@
     "imageSource": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
   },
   {
-    "id": 68,
+    "id": 69,
     "title": "Hugging Face Memo Series",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-16",
@@ -91,7 +104,7 @@
     "imageSource": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
   },
   {
-    "id": 69,
+    "id": 70,
     "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-16",
@@ -141,19 +154,6 @@
     "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
     "imageKind": "source",
     "imageSource": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
-  },
-  {
-    "id": 70,
-    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-15",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
-    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
   },
   {
     "id": 71,
