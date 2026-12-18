@@ -1,5 +1,16 @@
 [
   {
+    "id": 191,
+    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+    "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+    "date": "2026-12-18",
+    "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
+    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+  },
+  {
     "id": 1,
     "title": "Global post-election report",
     "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
@@ -22,7 +33,7 @@
     "imageSource": "https://openai.com/business/customer-stories/perfectted"
   },
   {
-    "id": 191,
+    "id": 192,
     "title": "Mistral takes aim at China’s open AI dominance with two new models",
     "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
     "date": "2026-12-17",
@@ -33,7 +44,7 @@
     "imageSource": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
   },
   {
-    "id": 192,
+    "id": 193,
     "title": "Lovable now lets you vibe-code native iOS and Android apps",
     "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
     "date": "2026-12-17",
@@ -44,7 +55,7 @@
     "imageSource": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
   },
   {
-    "id": 193,
+    "id": 194,
     "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
     "description": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
     "date": "2026-12-17",
@@ -55,7 +66,7 @@
     "imageSource": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
   },
   {
-    "id": 194,
+    "id": 195,
     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
     "description": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
     "date": "2026-12-17",
@@ -66,7 +77,7 @@
     "imageSource": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
   },
   {
-    "id": 195,
+    "id": 196,
     "title": "How Higgsfield built a fast-growing business around AI video",
     "description": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
     "date": "2026-12-17",
@@ -77,7 +88,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
   },
   {
-    "id": 196,
+    "id": 197,
     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
     "description": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
     "date": "2026-12-17",
@@ -88,7 +99,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
   },
   {
-    "id": 197,
+    "id": 198,
     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
     "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
     "date": "2026-12-17",
@@ -152,16 +163,5 @@
     "category": "AI News",
     "imageKind": "source",
     "imageSource": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
-  },
-  {
-    "id": 198,
-    "title": "State AGs say they don’t need new laws to rein in frontier AI",
-    "description": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
-    "date": "2026-12-16",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
-    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
   }
 ]
