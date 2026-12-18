@@ -1,8 +1,52 @@
 [
   {
-    "id": 191,
-    "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-    "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+    "id": 1,
+    "title": "How we built Intelligent UI in ChatGPT",
+    "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "date": "2026-12-18",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "category": "AI News",
+    "imageKind": "source",
+    "imageSource": "https://openai.com/index/how-we-built-intelligent-ui"
+  },
+  {
+    "id": 2,
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "date": "2026-12-18",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "category": "AI News",
+    "imageKind": "source",
+    "imageSource": "https://openai.com/index/introducing-gpt-live-1-2"
+  },
+  {
+    "id": 3,
+    "title": "Market beyond your means",
+    "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "date": "2026-12-18",
+    "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+    "link": "https://openai.com/index/market-beyond-your-means",
+    "category": "AI News",
+    "imageKind": "source",
+    "imageSource": "https://openai.com/index/market-beyond-your-means"
+  },
+  {
+    "id": 194,
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "description": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+    "date": "2026-12-18",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675",
+    "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+  },
+  {
+    "id": 195,
+    "title": "Thinking Machines launches its real-time AI model in limited preview",
+    "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
     "date": "2026-12-18",
     "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800",
     "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
@@ -11,7 +55,18 @@
     "imageSource": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
   },
   {
-    "id": 1,
+    "id": 203,
+    "title": "The shocking methane math of the data center boom",
+    "description": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of",
+    "date": "2026-12-18",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
+    "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+    "category": "AI Research",
+    "imageKind": "source",
+    "imageSource": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+  },
+  {
+    "id": 4,
     "title": "Global post-election report",
     "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
     "date": "2026-12-17",
@@ -22,7 +77,7 @@
     "imageSource": "https://openai.com/index/global-post-election-report"
   },
   {
-    "id": 2,
+    "id": 5,
     "title": "PerfectTed is making AI everyone’s advantage",
     "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
     "date": "2026-12-17",
@@ -33,7 +88,7 @@
     "imageSource": "https://openai.com/business/customer-stories/perfectted"
   },
   {
-    "id": 192,
+    "id": 196,
     "title": "Mistral takes aim at China’s open AI dominance with two new models",
     "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
     "date": "2026-12-17",
@@ -44,7 +99,7 @@
     "imageSource": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
   },
   {
-    "id": 193,
+    "id": 197,
     "title": "Lovable now lets you vibe-code native iOS and Android apps",
     "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
     "date": "2026-12-17",
@@ -55,7 +110,7 @@
     "imageSource": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
   },
   {
-    "id": 194,
+    "id": 198,
     "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
     "description": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
     "date": "2026-12-17",
@@ -66,7 +121,7 @@
     "imageSource": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
   },
   {
-    "id": 195,
+    "id": 199,
     "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
     "description": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
     "date": "2026-12-17",
@@ -77,7 +132,7 @@
     "imageSource": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
   },
   {
-    "id": 196,
+    "id": 200,
     "title": "How Higgsfield built a fast-growing business around AI video",
     "description": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
     "date": "2026-12-17",
@@ -88,7 +143,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
   },
   {
-    "id": 197,
+    "id": 201,
     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
     "description": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
     "date": "2026-12-17",
@@ -99,7 +154,7 @@
     "imageSource": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
   },
   {
-    "id": 198,
+    "id": 202,
     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
     "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
     "date": "2026-12-17",
@@ -108,60 +163,5 @@
     "category": "AI Industry",
     "imageKind": "source",
     "imageSource": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-  },
-  {
-    "id": 200,
-    "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s",
-    "date": "2026-12-17",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
-    "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-    "category": "AI Research",
-    "imageKind": "source",
-    "imageSource": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
-  },
-  {
-    "id": 201,
-    "title": "Why is the world so worried about China’s control of rare earths?",
-    "description": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s",
-    "date": "2026-12-17",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rare-earth-china.jpg?resize=1200,600",
-    "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-    "category": "AI Research",
-    "imageKind": "source",
-    "imageSource": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
-  },
-  {
-    "id": 202,
-    "title": "These 10 charts show what changed in AI in 2026",
-    "description": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time,",
-    "date": "2026-12-17",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
-    "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-    "category": "AI Research",
-    "imageKind": "source",
-    "imageSource": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
-  },
-  {
-    "id": 208,
-    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-    "description": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help",
-    "date": "2026-12-17",
-    "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-1680x945.png",
-    "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "category": "AI Hardware",
-    "imageKind": "source",
-    "imageSource": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
-  },
-  {
-    "id": 3,
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-    "date": "2026-12-16",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
-    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "category": "AI News",
-    "imageKind": "source",
-    "imageSource": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
   }
 ]

@@ -3,15 +3,15 @@
     "id": 1,
     "title": "Latent Space: The AI Engineer Podcast",
     "host": "Latent Space",
-    "description": "Latest episode: [AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads. December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
-    "link": "https://latent.space/p/ainews-claude-conjectures/",
+    "description": "Latest episode: The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology. Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+    "link": "https://latent.space/p/databricks-unity-ontology/",
     "category": "AI Engineering",
     "image": "https://latent.space/og/228169dfc525ba8bee689d238592e47e35d7483e76d4fa80a3175618a3719786.jpg",
     "sourceUrl": "https://www.latent.space/podcast",
     "checkedAt": "2026-12-18",
     "imageKind": "source",
     "imageSource": "https://www.latent.space/podcast",
-    "latestEpisode": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads"
+    "latestEpisode": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology"
   },
   {
     "id": 2,

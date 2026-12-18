@@ -1,32 +1,162 @@
 [
   {
-    "id": 667,
-    "title": "Senior Data Scientist",
-    "description": "Senior Data Scientist at Wrike. Open the official application link to review the requirements.",
+    "id": 662,
+    "title": "Principal AI Engineer",
+    "description": "Principal AI Engineer at Turing. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
-    "link": "https://job-boards.greenhouse.io/wrike/jobs/4765345005",
-    "company": "Wrike",
-    "location": "Poland - Remote",
+    "link": "https://job-boards.greenhouse.io/turing/jobs/6299969004",
+    "company": "Turing",
+    "location": "New York, United States",
+    "salary": "Not specified",
+    "date": "2026-12-18",
+    "category": "AI Engineering",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 860,
+    "title": "Principal Applied AI Engineer, ChatSRE",
+    "description": "Principal Applied AI Engineer, ChatSRE at OpenAI. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1/application",
+    "company": "OpenAI",
+    "location": "Mountain View",
+    "salary": "Not specified",
+    "date": "2026-12-18",
+    "category": "AI Engineering",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 865,
+    "title": "Member of Technical Staff, Machine Learning",
+    "description": "Member of Technical Staff, Machine Learning at Abridge. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://jobs.ashbyhq.com/Abridge/097490e8-48c6-46e3-a0ce-882151fb4fa2/application",
+    "company": "Abridge",
+    "location": "SF Office, NYC Office",
+    "salary": "Not specified",
+    "date": "2026-12-18",
+    "category": "Machine Learning & Data Science",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 196,
+    "title": "Head of Machine Learning - Perception and Detections",
+    "description": "Head of Machine Learning - Perception and Detections at Samsara. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://www.samsara.com/company/careers/roles/8429945?gh_jid=8429945",
+    "company": "Samsara",
+    "location": "Remote - SF Bay Area",
     "salary": "Not specified",
     "date": "2026-12-17",
     "category": "Machine Learning & Data Science",
     "imageKind": "placeholder"
   },
   {
-    "id": 668,
-    "title": "Senior Data Scientist",
-    "description": "Senior Data Scientist at Wrike. Open the official application link to review the requirements.",
+    "id": 216,
+    "title": "Staff Data Scientist, Rider Experience",
+    "description": "Staff Data Scientist, Rider Experience at Lyft. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
-    "link": "https://job-boards.greenhouse.io/wrike/jobs/4765346005",
-    "company": "Wrike",
-    "location": "Lithuania - Remote",
+    "link": "https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002",
+    "company": "Lyft",
+    "location": "San Francisco, CA",
     "salary": "Not specified",
     "date": "2026-12-17",
     "category": "Machine Learning & Data Science",
     "imageKind": "placeholder"
   },
   {
-    "id": 669,
+    "id": 217,
+    "title": "Staff Data Scientist, Rider Experience",
+    "description": "Staff Data Scientist, Rider Experience at Lyft. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://app.careerpuck.com/job-board/lyft/job/8989165002?gh_jid=8989165002",
+    "company": "Lyft",
+    "location": "New York, NY",
+    "salary": "Not specified",
+    "date": "2026-12-17",
+    "category": "Machine Learning & Data Science",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 339,
+    "title": "Mission Software Engineer, Robotics",
+    "description": "Mission Software Engineer, Robotics at Anduril. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007",
+    "company": "Anduril",
+    "location": "Costa Mesa, California, United States",
+    "salary": "Not specified",
+    "date": "2026-12-17",
+    "category": "Robotics & AI",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 370,
+    "title": "Senior Mission Software Engineer, Robotics",
+    "description": "Senior Mission Software Engineer, Robotics at Anduril. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://boards.greenhouse.io/andurilindustries/jobs/5329100007?gh_jid=5329100007",
+    "company": "Anduril",
+    "location": "Costa Mesa, California, United States",
+    "salary": "Not specified",
+    "date": "2026-12-17",
+    "category": "Robotics & AI",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 487,
+    "title": "Senior Manager, Order Bookings & Fulfillment",
+    "description": "Senior Manager, Order Bookings & Fulfillment at Rubrik. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://www.rubrik.com/company/careers/departments/job.8498463?gh_jid=8498463",
+    "company": "Rubrik",
+    "location": "Palo Alto",
+    "salary": "Not specified",
+    "date": "2026-12-17",
+    "category": "AI Engineering",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 579,
+    "title": "ML Engineer",
+    "description": "ML Engineer at Epic Games. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://epicgames.com/careers/jobs/6298687004?gh_jid=6298687004",
+    "company": "Epic Games",
+    "location": "London, England, United Kingdom",
+    "salary": "Not specified",
+    "date": "2026-12-17",
+    "category": "Machine Learning & Data Science",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 614,
+    "title": "Product Manager (LLM Curated Data Products)",
+    "description": "Product Manager (LLM Curated Data Products) at Flatiron Health. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://flatiron.com/careers/open-positions/job?gh_jid=8498525",
+    "company": "Flatiron Health",
+    "location": "London office",
+    "salary": "Not specified",
+    "date": "2026-12-17",
+    "category": "AI Engineering",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 615,
+    "title": "Product Manager (LLM Curated Data Products)",
+    "description": "Product Manager (LLM Curated Data Products) at Flatiron Health. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://flatiron.com/careers/open-positions/job?gh_jid=8498124",
+    "company": "Flatiron Health",
+    "location": "Berlin office",
+    "salary": "Not specified",
+    "date": "2026-12-17",
+    "category": "AI Engineering",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 663,
     "title": "Senior Data Scientist",
     "description": "Senior Data Scientist at Wrike. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -39,7 +169,85 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 178,
+    "id": 664,
+    "title": "Senior Data Scientist",
+    "description": "Senior Data Scientist at Wrike. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://job-boards.greenhouse.io/wrike/jobs/4765346005",
+    "company": "Wrike",
+    "location": "Lithuania - Remote",
+    "salary": "Not specified",
+    "date": "2026-12-17",
+    "category": "Machine Learning & Data Science",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 665,
+    "title": "Senior Data Scientist",
+    "description": "Senior Data Scientist at Wrike. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://job-boards.greenhouse.io/wrike/jobs/4765345005",
+    "company": "Wrike",
+    "location": "Poland - Remote",
+    "salary": "Not specified",
+    "date": "2026-12-17",
+    "category": "Machine Learning & Data Science",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 964,
+    "title": "AI Engineering Manager (f/m/div.)",
+    "description": "AI Engineering Manager (f/m/div.) at Bosch Group. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000167767309",
+    "company": "Bosch Group",
+    "location": "Lisboa, Portugal",
+    "salary": "Not specified",
+    "date": "2026-12-17",
+    "category": "AI Engineering",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 965,
+    "title": "AI Engineer",
+    "description": "AI Engineer at Bosch Group. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000167671789",
+    "company": "Bosch Group",
+    "location": "Šimanovci, Vojvodina, Serbia",
+    "salary": "Not specified",
+    "date": "2026-12-17",
+    "category": "AI Engineering",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 974,
+    "title": "Data Scientist",
+    "description": "Data Scientist at Delivery Hero. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://jobs.smartrecruiters.com/DeliveryHero/744000167667249",
+    "company": "Delivery Hero",
+    "location": "Montevideo, Montevideo Department, Uruguay",
+    "salary": "Not specified",
+    "date": "2026-12-17",
+    "category": "Machine Learning & Data Science",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 975,
+    "title": "Data Scientist",
+    "description": "Data Scientist at Delivery Hero. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://jobs.smartrecruiters.com/DeliveryHero/744000167667009",
+    "company": "Delivery Hero",
+    "location": "CABA, Argentina",
+    "salary": "Not specified",
+    "date": "2026-12-17",
+    "category": "Machine Learning & Data Science",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 171,
     "title": "Research Scientist, Life Sciences (Infectious Disease)",
     "description": "Research Scientist, Life Sciences (Infectious Disease) at Anthropic. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -52,7 +260,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 213,
+    "id": 207,
     "title": "Data Scientist, Algorithms - Integrity & Identity",
     "description": "Data Scientist, Algorithms - Integrity & Identity at Lyft. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -65,7 +273,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 256,
+    "id": 251,
     "title": "Sr Architect, Machine Learning – Identity, Fraud & Risk",
     "description": "Sr Architect, Machine Learning – Identity, Fraud & Risk at Twilio. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -78,7 +286,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 329,
+    "id": 322,
     "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Canada | Remote",
     "description": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Canada | Remote at Grafana Labs. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -91,7 +299,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 330,
+    "id": 323,
     "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",
     "description": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote at Grafana Labs. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -104,7 +312,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 331,
+    "id": 324,
     "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote",
     "description": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote at Grafana Labs. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -117,7 +325,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 332,
+    "id": 325,
     "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote",
     "description": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote at Grafana Labs. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -130,7 +338,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 333,
+    "id": 326,
     "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote",
     "description": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote at Grafana Labs. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -143,7 +351,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 334,
+    "id": 327,
     "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote",
     "description": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote at Grafana Labs. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -156,7 +364,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 335,
+    "id": 328,
     "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | USA | Remote",
     "description": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | USA | Remote at Grafana Labs. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -169,7 +377,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 443,
+    "id": 438,
     "title": "Lead Finance AI Engineer",
     "description": "Lead Finance AI Engineer at Attentive. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -182,7 +390,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 603,
+    "id": 599,
     "title": "Senior Machine Learning Engineer",
     "description": "Senior Machine Learning Engineer at Earnin. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -195,7 +403,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 617,
+    "id": 612,
     "title": "Senior Applied Research Scientist – Maternal & Child Health",
     "description": "Senior Applied Research Scientist – Maternal & Child Health at Truveta. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -208,7 +416,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 651,
+    "id": 648,
     "title": "Forward Deployed Robotics Engineer",
     "description": "Forward Deployed Robotics Engineer at Instawork. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -221,7 +429,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 813,
+    "id": 810,
     "title": "Data Scientist, Capacity Analysis & Tooling",
     "description": "Data Scientist, Capacity Analysis & Tooling at OpenAI. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -234,7 +442,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 939,
+    "id": 936,
     "title": "MTS - Platform Foundations, Security",
     "description": "MTS - Platform Foundations, Security at Reflection AI. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -247,7 +455,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 967,
+    "id": 966,
     "title": "AI Engineer – Agentic AI",
     "description": "AI Engineer – Agentic AI at Bosch Group. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -260,7 +468,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 968,
+    "id": 967,
     "title": "Agentic Robotics Scientist (LLM-Driven Robot Agents)_CR",
     "description": "Agentic Robotics Scientist (LLM-Driven Robot Agents)_CR at Bosch Group. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -273,7 +481,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 969,
+    "id": 968,
     "title": "Robotics Deployment Scientist (Post-Training / Model Adaptation)_CR",
     "description": "Robotics Deployment Scientist (Post-Training / Model Adaptation)_CR at Bosch Group. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -286,7 +494,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 970,
+    "id": 969,
     "title": "Research Scientist (Tactile Sensor & Multi-sensor fusion)_CR",
     "description": "Research Scientist (Tactile Sensor & Multi-sensor fusion)_CR at Bosch Group. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -299,7 +507,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 971,
+    "id": 970,
     "title": "AI4Science Research Scientist_CR",
     "description": "AI4Science Research Scientist_CR at Bosch Group. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -325,7 +533,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 76,
+    "id": 75,
     "title": "Staff Machine Learning Engineer, Content Understanding",
     "description": "Staff Machine Learning Engineer, Content Understanding at Pinterest. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -338,7 +546,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 82,
+    "id": 81,
     "title": "Machine Learning Platform Engineer",
     "description": "Machine Learning Platform Engineer at Reddit. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -351,7 +559,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 92,
+    "id": 91,
     "title": "Senior Machine Learning Platform Engineer",
     "description": "Senior Machine Learning Platform Engineer at Reddit. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -364,7 +572,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 103,
+    "id": 102,
     "title": "Staff Machine Learning Engineer, Ads",
     "description": "Staff Machine Learning Engineer, Ads at Reddit. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -377,7 +585,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 127,
+    "id": 124,
     "title": "Machine Learning Engineer, PhD Intern",
     "description": "Machine Learning Engineer, PhD Intern at Instacart. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -390,7 +598,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 128,
+    "id": 125,
     "title": "Machine Learning PhD Intern, Economics",
     "description": "Machine Learning PhD Intern, Economics at Instacart. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -403,7 +611,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 129,
+    "id": 126,
     "title": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform",
     "description": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform at Instacart. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -416,7 +624,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 130,
+    "id": 127,
     "title": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform",
     "description": "Senior Engineering Manager, ML Infrastructure & Generative AI Platform at Instacart. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -429,7 +637,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 226,
+    "id": 221,
     "title": "[2027] Machine Learning Engineer, Early Career",
     "description": "[2027] Machine Learning Engineer, Early Career at Roblox. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -442,20 +650,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 604,
-    "title": "Senior Machine Learning Engineer",
-    "description": "Senior Machine Learning Engineer at Earnin. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://job-boards.greenhouse.io/earnin/jobs/8477627",
-    "company": "Earnin",
-    "location": "Bengaluru, India",
-    "salary": "Not specified",
-    "date": "2026-12-15",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 605,
+    "id": 598,
     "title": "Senior Machine Learning Engineer",
     "description": "Senior Machine Learning Engineer at Earnin. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -468,7 +663,20 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 642,
+    "id": 600,
+    "title": "Senior Machine Learning Engineer",
+    "description": "Senior Machine Learning Engineer at Earnin. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://job-boards.greenhouse.io/earnin/jobs/8477627",
+    "company": "Earnin",
+    "location": "Bengaluru, India",
+    "salary": "Not specified",
+    "date": "2026-12-15",
+    "category": "Machine Learning & Data Science",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 639,
     "title": "Senior Data Scientist",
     "description": "Senior Data Scientist at Riskified. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -481,7 +689,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 695,
+    "id": 692,
     "title": "Sr Data Scientist, Compliance",
     "description": "Sr Data Scientist, Compliance at OKX. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -494,7 +702,20 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 776,
+    "id": 722,
+    "title": "Operations Manager, Fulfillment",
+    "description": "Operations Manager, Fulfillment at Thrive Market. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://thrivemarketjobs.com/job_posting.html?id=4552457009&gh_jid=4552457009",
+    "company": "Thrive Market",
+    "location": "Reno, NV",
+    "salary": "Not specified",
+    "date": "2026-12-15",
+    "category": "AI Engineering",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 773,
     "title": "Data Scientist, Forward Deployed Engineering",
     "description": "Data Scientist, Forward Deployed Engineering at OpenAI. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -507,7 +728,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 972,
+    "id": 971,
     "title": "Junior Managers Program (Trainee) - Starte deine Leadership Journey im Bereich HR Tech, Digitalisierung und Generative AI",
     "description": "Junior Managers Program (Trainee) - Starte deine Leadership Journey im Bereich HR Tech, Digitalisierung und Generative AI at Bosch Group. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -520,7 +741,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 973,
+    "id": 972,
     "title": "Research Scientist for Power Electronics_CR",
     "description": "Research Scientist for Power Electronics_CR at Bosch Group. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -533,7 +754,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 974,
+    "id": 973,
     "title": "Research Scientist on Mechatronic System Dynamics_CR",
     "description": "Research Scientist on Mechatronic System Dynamics_CR at Bosch Group. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -559,7 +780,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 43,
+    "id": 42,
     "title": "Data Scientist Product, Corporate Strategy",
     "description": "Data Scientist Product, Corporate Strategy at Robinhood. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -572,7 +793,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 48,
+    "id": 47,
     "title": "AI Engineer",
     "description": "AI Engineer at Figma. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -585,7 +806,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 54,
+    "id": 53,
     "title": "Senior Data Scientist",
     "description": "Senior Data Scientist at Asana. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -598,7 +819,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 186,
+    "id": 179,
     "title": "AI Engineer – Forward Deployed Engineering (AI FDE)",
     "description": "AI Engineer – Forward Deployed Engineering (AI FDE) at Databricks. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -611,7 +832,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 196,
+    "id": 189,
     "title": "Product Marketing Manager, Machine Learning",
     "description": "Product Marketing Manager, Machine Learning at Databricks. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -624,7 +845,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 257,
+    "id": 252,
     "title": "Staff, Applied Data Scientist",
     "description": "Staff, Applied Data Scientist at Twilio. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -637,7 +858,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 340,
+    "id": 333,
     "title": "Computer Vision Engineer, Space Special Programs",
     "description": "Computer Vision Engineer, Space Special Programs at Anduril. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -650,7 +871,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 353,
+    "id": 346,
     "title": "Research Scientist, Path Planning",
     "description": "Research Scientist, Path Planning at Anduril. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -663,7 +884,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 381,
+    "id": 376,
     "title": "Senior Research Scientist, Path Planning",
     "description": "Senior Research Scientist, Path Planning at Anduril. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -676,7 +897,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 675,
+    "id": 672,
     "title": "Machine Learning Engineer, Security Assurance, McLean, VA",
     "description": "Machine Learning Engineer, Security Assurance, McLean, VA at Appian. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -689,7 +910,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 965,
+    "id": 962,
     "title": "Data Scientist",
     "description": "Data Scientist at Version 1. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -699,19 +920,6 @@
     "salary": "Not specified",
     "date": "2026-12-14",
     "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 975,
-    "title": "Senior AI Engineer (Agent Systems & Databricks Platform), Mobility Aftermarket Division",
-    "description": "Senior AI Engineer (Agent Systems & Databricks Platform), Mobility Aftermarket Division at Bosch Group. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000166921105",
-    "company": "Bosch Group",
-    "location": "District 2, Thu Duc City, Ho Chi Minh, Vietnam",
-    "salary": "Not specified",
-    "date": "2026-12-14",
-    "category": "AI Engineering",
     "imageKind": "placeholder"
   },
   {
@@ -728,7 +936,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 252,
+    "id": 247,
     "title": "Machine Learning Engineer L2",
     "description": "Machine Learning Engineer L2 at Twilio. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -741,7 +949,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 253,
+    "id": 248,
     "title": "Machine Learning Engineer L3",
     "description": "Machine Learning Engineer L3 at Twilio. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -754,7 +962,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 109,
+    "id": 108,
     "title": "Staff Machine Learning Engineer, Ads Measurement",
     "description": "Staff Machine Learning Engineer, Ads Measurement at Reddit. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -767,7 +975,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 161,
+    "id": 154,
     "title": "Manager, Applied AI Engineer Specialists",
     "description": "Manager, Applied AI Engineer Specialists at Anthropic. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -780,7 +988,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 184,
+    "id": 177,
     "title": "AI Engineer, AI FDE",
     "description": "AI Engineer, AI FDE at Databricks. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -793,7 +1001,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 189,
+    "id": 182,
     "title": "Evergreen - AI Engineer, AI FDE",
     "description": "Evergreen - AI Engineer, AI FDE at Databricks. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -806,7 +1014,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 216,
+    "id": 210,
     "title": "Data Scientist, Causal Inference - Offerings",
     "description": "Data Scientist, Causal Inference - Offerings at Lyft. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -819,7 +1027,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 295,
+    "id": 288,
     "title": "Revenue Data Scientist",
     "description": "Revenue Data Scientist at Gusto. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -832,7 +1040,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 616,
+    "id": 611,
     "title": "ML PhD Intern - LLMs & Generative AI",
     "description": "ML PhD Intern - LLMs & Generative AI at Truveta. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -845,7 +1053,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 680,
+    "id": 677,
     "title": "Senior Data Scientist - Risk ML and AI",
     "description": "Senior Data Scientist - Risk ML and AI at Mercury. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -858,7 +1066,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 720,
+    "id": 716,
     "title": "Senior Data Scientist, Consumer (all genders)",
     "description": "Senior Data Scientist, Consumer (all genders) at HelloFresh. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -871,7 +1079,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 938,
+    "id": 935,
     "title": "MTS - Shared Services, Security",
     "description": "MTS - Shared Services, Security at Reflection AI. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -884,7 +1092,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 964,
+    "id": 961,
     "title": "Dual Enrollment Support Specialist",
     "description": "Dual Enrollment Support Specialist at The Wonderful Company. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -897,7 +1105,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 124,
+    "id": 121,
     "title": "Staff Machine Learning Engineer (Credit International ML)",
     "description": "Staff Machine Learning Engineer (Credit International ML) at Affirm. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -910,7 +1118,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 126,
+    "id": 122,
     "title": "Staff Machine Learning Engineer (Credit International ML)",
     "description": "Staff Machine Learning Engineer (Credit International ML) at Affirm. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -923,7 +1131,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 156,
+    "id": 149,
     "title": "Applied AI Engineering Manager, Beneficial Deployments, Life Sciences (AI in Molecular Design)",
     "description": "Applied AI Engineering Manager, Beneficial Deployments, Life Sciences (AI in Molecular Design) at Anthropic. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -936,7 +1144,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 223,
+    "id": 218,
     "title": "[2027] Data Scientist - PhD Early Career - Economy",
     "description": "[2027] Data Scientist - PhD Early Career - Economy at Roblox. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -949,7 +1157,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 234,
+    "id": 229,
     "title": "Principal Machine Learning Engineer, Reliability",
     "description": "Principal Machine Learning Engineer, Reliability at Roblox. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -962,7 +1170,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 337,
+    "id": 330,
     "title": "AI Engineer",
     "description": "AI Engineer at Anduril. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -975,7 +1183,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 352,
+    "id": 347,
     "title": "Research Scientist, Path Planning",
     "description": "Research Scientist, Path Planning at Anduril. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -988,7 +1196,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 358,
+    "id": 352,
     "title": "Robotics Software Engineer",
     "description": "Robotics Software Engineer at Anduril. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -1001,7 +1209,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 382,
+    "id": 377,
     "title": "Senior Research Scientist, Path Planning",
     "description": "Senior Research Scientist, Path Planning at Anduril. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -1014,7 +1222,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 390,
+    "id": 385,
     "title": "Senior Robotics Software Engineer, Air Vehicle Autonomy",
     "description": "Senior Robotics Software Engineer, Air Vehicle Autonomy at Anduril. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -1027,7 +1235,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 405,
+    "id": 400,
     "title": "Software Engineer, Robotics Tracking and Fusion",
     "description": "Software Engineer, Robotics Tracking and Fusion at Anduril. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -1040,7 +1248,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 406,
+    "id": 401,
     "title": "Software Engineer, Robotics Tracking and Fusion",
     "description": "Software Engineer, Robotics Tracking and Fusion at Anduril. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -1050,19 +1258,6 @@
     "salary": "Not specified",
     "date": "2026-12-10",
     "category": "Robotics & AI",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 718,
-    "title": "Director, Value Stream Fulfillment (all genders)",
-    "description": "Director, Value Stream Fulfillment (all genders) at HelloFresh. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://careers.hellofresh.com/global/en/job/8442000?gh_jid=8442000",
-    "company": "HelloFresh",
-    "location": "København, Capital RegionDenmark, Denmark",
-    "salary": "Not specified",
-    "date": "2026-12-10",
-    "category": "AI Engineering",
     "imageKind": "placeholder"
   },
   {
@@ -1079,7 +1274,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 46,
+    "id": 45,
     "title": "Senior Machine Learning Engineer",
     "description": "Senior Machine Learning Engineer at Robinhood. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -1092,7 +1287,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 263,
+    "id": 258,
     "title": "Sr. Staff Machine Learning Engineer",
     "description": "Sr. Staff Machine Learning Engineer at Zscaler. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -1101,201 +1296,6 @@
     "location": "Santa Clara, California, USA",
     "salary": "Not specified",
     "date": "2026-12-09",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 344,
-    "title": "Machine Learning Tracking Engineer",
-    "description": "Machine Learning Tracking Engineer at Anduril. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://boards.greenhouse.io/andurilindustries/jobs/5209006007?gh_jid=5209006007",
-    "company": "Anduril",
-    "location": "Waltham, Massachusetts, United States",
-    "salary": "Not specified",
-    "date": "2026-12-09",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 345,
-    "title": "Machine Learning Tracking Engineer",
-    "description": "Machine Learning Tracking Engineer at Anduril. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007",
-    "company": "Anduril",
-    "location": "Broomfield, Colorado, United States",
-    "salary": "Not specified",
-    "date": "2026-12-09",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 374,
-    "title": "Senior Machine Learning Tracking Engineer",
-    "description": "Senior Machine Learning Tracking Engineer at Anduril. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://boards.greenhouse.io/andurilindustries/jobs/5322230007?gh_jid=5322230007",
-    "company": "Anduril",
-    "location": "Waltham, Massachusetts, United States",
-    "salary": "Not specified",
-    "date": "2026-12-09",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 375,
-    "title": "Senior Machine Learning Tracking Engineer",
-    "description": "Senior Machine Learning Tracking Engineer at Anduril. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007",
-    "company": "Anduril",
-    "location": "Broomfield, Colorado, United States",
-    "salary": "Not specified",
-    "date": "2026-12-09",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 467,
-    "title": "Senior Machine Learning Engineer",
-    "description": "Senior Machine Learning Engineer at Mozilla. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://job-boards.greenhouse.io/mozilla/jobs/8462997",
-    "company": "Mozilla",
-    "location": "Remote US",
-    "salary": "Not specified",
-    "date": "2026-12-09",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 468,
-    "title": "Senior Machine Learning Engineer",
-    "description": "Senior Machine Learning Engineer at Mozilla. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://job-boards.greenhouse.io/mozilla/jobs/8471779",
-    "company": "Mozilla",
-    "location": "Remote Canada",
-    "salary": "Not specified",
-    "date": "2026-12-09",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 862,
-    "title": "Electrical Engineer, Power & Charging Systems",
-    "description": "Electrical Engineer, Power & Charging Systems at OpenAI. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://jobs.ashbyhq.com/openai/5a16b8f1-53a4-462b-af46-49872bf2549e/application",
-    "company": "OpenAI",
-    "location": "San Francisco",
-    "salary": "Not specified",
-    "date": "2026-12-09",
-    "category": "Robotics & AI",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 863,
-    "title": "Research Engineer/Research Scientist-Post Training, Consumer Agents",
-    "description": "Research Engineer/Research Scientist-Post Training, Consumer Agents at OpenAI. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://jobs.ashbyhq.com/openai/c33a5bc3-208f-4691-9c6d-8c672ea82fc8/application",
-    "company": "OpenAI",
-    "location": "San Francisco",
-    "salary": "Not specified",
-    "date": "2026-12-09",
-    "category": "AI Research",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 864,
-    "title": "Data Scientist, Growth Marketing",
-    "description": "Data Scientist, Growth Marketing at Notion. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4/application",
-    "company": "Notion",
-    "location": "San Francisco, California, New York",
-    "salary": "Not specified",
-    "date": "2026-12-09",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 70,
-    "title": "Sr. Staff Machine Learning Engineer, Growth Science",
-    "description": "Sr. Staff Machine Learning Engineer, Growth Science at Pinterest. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://www.pinterestcareers.com/jobs/?gh_jid=8464429",
-    "company": "Pinterest",
-    "location": "San Francisco, CA, US; Remote, US",
-    "salary": "Not specified",
-    "date": "2026-12-08",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 187,
-    "title": "AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)",
-    "description": "AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus) at Databricks. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931449002",
-    "company": "Databricks",
-    "location": "Maryland; Virginia; Washington, D.C.",
-    "salary": "Not specified",
-    "date": "2026-12-08",
-    "category": "AI Engineering",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 870,
-    "title": "Data Scientist, Analytics",
-    "description": "Data Scientist, Analytics at Decagon. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://jobs.ashbyhq.com/decagon/da7b2a8d-e090-4ee3-b4fb-359827c6a3ec/application",
-    "company": "Decagon",
-    "location": "San Francisco",
-    "salary": "Not specified",
-    "date": "2026-12-08",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 884,
-    "title": "Machine Learning Scientist",
-    "description": "Machine Learning Scientist at Suno. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://jobs.ashbyhq.com/suno/f2f03ea8-18e1-460a-acae-4390ebe51771/application",
-    "company": "Suno",
-    "location": "Boston, San Francisco",
-    "salary": "Not specified",
-    "date": "2026-12-08",
-    "category": "Machine Learning & Data Science",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 890,
-    "title": "Applied AI Engineer",
-    "description": "Applied AI Engineer at Baseten. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://jobs.ashbyhq.com/baseten/56439678-00db-4d18-8ae8-80391adf0546/application",
-    "company": "Baseten",
-    "location": "London",
-    "salary": "Not specified",
-    "date": "2026-12-08",
-    "category": "AI Engineering",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 319,
-    "title": "Staff Data Scientist - Pricing",
-    "description": "Staff Data Scientist - Pricing at SoFi. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://sofi.com/careers/job/8214631003?gh_jid=8214631003",
-    "company": "SoFi",
-    "location": "United States",
-    "salary": "Not specified",
-    "date": "2026-12-07",
     "category": "Machine Learning & Data Science",
     "imageKind": "placeholder"
   }
