@@ -1,5 +1,5 @@
 {
-  "runDate": "2026-12-18",
+  "runDate": "2026-12-19",
   "sections": {
     "news": {
       "status": "updated",
@@ -38,8 +38,8 @@
     },
     "podcasts": {
       "status": "updated",
-      "checked": 3,
-      "retained": 1
+      "checked": 2,
+      "retained": 2
     },
     "community": {
       "status": "updated",
@@ -48,8 +48,8 @@
     },
     "websites": {
       "status": "updated",
-      "checked": 3,
-      "retained": 7
+      "checked": 5,
+      "retained": 5
     },
     "resources": {
       "status": "updated",
