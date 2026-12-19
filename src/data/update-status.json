@@ -28,13 +28,13 @@
     },
     "companies": {
       "status": "updated",
-      "checked": 10,
-      "retained": 2
+      "checked": 11,
+      "retained": 1
     },
     "startups": {
       "status": "updated",
-      "checked": 9,
-      "retained": 3
+      "checked": 10,
+      "retained": 2
     },
     "podcasts": {
       "status": "updated",
