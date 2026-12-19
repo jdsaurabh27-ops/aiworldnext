@@ -1,6 +1,6 @@
 [
   {
-    "id": 1,
+    "id": 65,
     "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-18",
@@ -13,7 +13,7 @@
     "imageSource": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
   },
   {
-    "id": 2,
+    "id": 66,
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-18",
@@ -26,7 +26,7 @@
     "imageSource": "https://huggingface.co/blog/qwen4-harness-adapters"
   },
   {
-    "id": 3,
+    "id": 67,
     "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-17",
@@ -39,7 +39,7 @@
     "imageSource": "https://huggingface.co/blog/allenai/molmo3-vllm"
   },
   {
-    "id": 4,
+    "id": 68,
     "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-17",
@@ -52,7 +52,7 @@
     "imageSource": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
   },
   {
-    "id": 5,
+    "id": 69,
     "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-17",
@@ -65,7 +65,7 @@
     "imageSource": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
   },
   {
-    "id": 6,
+    "id": 70,
     "title": "SmolSwarm: learning to collaborate through self-distillation",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-17",
@@ -78,7 +78,33 @@
     "imageSource": "https://huggingface.co/blog/smolswarm"
   },
   {
-    "id": 7,
+    "id": 1,
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "description": "Read the original report from Google DeepMind.",
+    "date": "2026-12-16",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "category": "AI Research",
+    "author": "Google DeepMind",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+  },
+  {
+    "id": 2,
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "description": "Read the original report from Google DeepMind.",
+    "date": "2026-12-16",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "category": "AI Research",
+    "author": "Google DeepMind",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+  },
+  {
+    "id": 71,
     "title": "Hugging Face Memo Series",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-16",
@@ -91,7 +117,7 @@
     "imageSource": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
   },
   {
-    "id": 8,
+    "id": 72,
     "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-16",
@@ -104,7 +130,46 @@
     "imageSource": "https://huggingface.co/blog/tokenizers-v1-release"
   },
   {
-    "id": 9,
+    "id": 3,
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "description": "Read the original report from Google DeepMind.",
+    "date": "2026-12-15",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "category": "AI Research",
+    "author": "Google DeepMind",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+  },
+  {
+    "id": 4,
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "description": "Read the original report from Google DeepMind.",
+    "date": "2026-12-15",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__16x9.width-1300.png",
+    "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "category": "AI Research",
+    "author": "Google DeepMind",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+  },
+  {
+    "id": 5,
+    "title": "Gemini Decision 2: A frontier decision model",
+    "description": "Read the original report from Google DeepMind.",
+    "date": "2026-12-15",
+    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+    "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "category": "AI Research",
+    "author": "Google DeepMind",
+    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
+    "imageKind": "source",
+    "imageSource": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+  },
+  {
+    "id": 73,
     "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-15",
@@ -117,7 +182,7 @@
     "imageSource": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
   },
   {
-    "id": 10,
+    "id": 74,
     "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
     "description": "Read the original report from Hugging Face.",
     "date": "2026-12-15",
@@ -128,70 +193,5 @@
     "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
     "imageKind": "source",
     "imageSource": "https://huggingface.co/blog/ibm-research/rad-tfm"
-  },
-  {
-    "id": 11,
-    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-15",
-    "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
-    "link": "https://huggingface.co/blog/diffusersjs",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/diffusersjs"
-  },
-  {
-    "id": 12,
-    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-15",
-    "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
-    "link": "https://huggingface.co/blog/phonon-small",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/phonon-small"
-  },
-  {
-    "id": 13,
-    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-11",
-    "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
-    "link": "https://huggingface.co/blog/training-swarms-part-2",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/training-swarms-part-2"
-  },
-  {
-    "id": 14,
-    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-11",
-    "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
-    "link": "https://huggingface.co/blog/hf-s3ream",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/hf-s3ream"
-  },
-  {
-    "id": 15,
-    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-    "description": "Read the original report from Hugging Face.",
-    "date": "2026-12-10",
-    "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
-    "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-    "category": "AI Tools & Research",
-    "author": "Hugging Face",
-    "authorImage": "https://ui-avatars.com/api/?name=AIWorldNext",
-    "imageKind": "source",
-    "imageSource": "https://huggingface.co/blog/qvac/transcribepsy2"
   }
 ]
