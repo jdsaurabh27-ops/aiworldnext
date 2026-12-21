@@ -123,7 +123,7 @@
   {
     "id": 13,
     "title": "Murf AI",
-    "description": "Generate human-like speech and deploy Conversational agents with Murf AI. The complete AI Voice platform trusted by 10 million+ developers, businesses, and creators.",
+    "description": "Falcon TTS gives agents a natural-sounding voice. Finch STT transcribes callers as they speak. Priced at $0.01/1000 chars & $0.12/hour of audio.",
     "price": "See official pricing",
     "image": "https://murf.ai/public-assets/website/out/favicon.100w.webp",
     "imageKind": "logo",
