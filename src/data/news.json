@@ -1,5 +1,16 @@
 [
   {
+    "id": 213,
+    "title": "AI in science: 5 existential questions, answered",
+    "description": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded",
+    "date": "2026-12-22",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Full-1a.jpg?resize=1200,600",
+    "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+    "category": "AI Research",
+    "imageKind": "source",
+    "imageSource": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+  },
+  {
     "id": 1,
     "title": "Introducing OpenAI Voyager",
     "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
@@ -33,8 +44,8 @@
     "imageSource": "https://openai.com/index/introducing-gpt-6-2-cyber"
   },
   {
-    "id": 196,
-    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+    "id": 195,
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
     "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
     "date": "2026-12-21",
     "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
@@ -44,7 +55,7 @@
     "imageSource": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
   },
   {
-    "id": 197,
+    "id": 196,
     "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
     "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
     "date": "2026-12-21",
@@ -55,7 +66,7 @@
     "imageSource": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
   },
   {
-    "id": 198,
+    "id": 197,
     "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
     "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
     "date": "2026-12-21",
@@ -66,7 +77,7 @@
     "imageSource": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
   },
   {
-    "id": 199,
+    "id": 198,
     "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
     "description": "Pricing will remain the same for both models.",
     "date": "2026-12-21",
@@ -77,7 +88,7 @@
     "imageSource": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
   },
   {
-    "id": 200,
+    "id": 199,
     "title": "Another AI employee leaves Google over frontier pacing concerns",
     "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
     "date": "2026-12-21",
@@ -88,7 +99,7 @@
     "imageSource": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
   },
   {
-    "id": 201,
+    "id": 200,
     "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
     "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
     "date": "2026-12-21",
@@ -99,7 +110,7 @@
     "imageSource": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
   },
   {
-    "id": 202,
+    "id": 201,
     "title": "Proton takes on Google Translate with a privacy-focused translation service",
     "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
     "date": "2026-12-21",
@@ -110,7 +121,7 @@
     "imageSource": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
   },
   {
-    "id": 203,
+    "id": 202,
     "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
     "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
     "date": "2026-12-21",
@@ -121,7 +132,7 @@
     "imageSource": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
   },
   {
-    "id": 204,
+    "id": 203,
     "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
     "description": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
     "date": "2026-12-21",
@@ -132,7 +143,7 @@
     "imageSource": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
   },
   {
-    "id": 205,
+    "id": 204,
     "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
     "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
     "date": "2026-12-21",
@@ -143,7 +154,7 @@
     "imageSource": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
   },
   {
-    "id": 206,
+    "id": 205,
     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
     "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
     "date": "2026-12-21",
@@ -152,16 +163,5 @@
     "category": "AI Industry",
     "imageKind": "source",
     "imageSource": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
-  },
-  {
-    "id": 214,
-    "title": "Why biologists sense an AI reckoning ahead",
-    "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything",
-    "date": "2026-12-21",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
-    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-    "category": "AI Research",
-    "imageKind": "source",
-    "imageSource": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   }
 ]

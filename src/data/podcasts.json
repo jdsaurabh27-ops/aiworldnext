@@ -3,15 +3,15 @@
     "id": 1,
     "title": "Latent Space: The AI Engineer Podcast",
     "host": "Latent Space",
-    "description": "Latest episode: How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator. How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-    "link": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+    "description": "Latest episode: [AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy. December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+    "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
     "category": "AI Engineering",
     "image": "https://latent.space/og/228169dfc525ba8bee689d238592e47e35d7483e76d4fa80a3175618a3719786.jpg",
     "sourceUrl": "https://www.latent.space/podcast",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "imageKind": "source",
     "imageSource": "https://www.latent.space/podcast",
-    "latestEpisode": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator"
+    "latestEpisode": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy"
   },
   {
     "id": 2,
@@ -33,7 +33,7 @@
     "category": "Applied AI",
     "image": "https://practicalai.show/brand/social-card.png",
     "sourceUrl": "https://practicalai.show/",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "imageKind": "source",
     "logoIcon": "https://www.google.com/s2/favicons?domain=practicalai.show&sz=128",
     "imageSource": "https://practicalai.show/"
@@ -47,7 +47,7 @@
     "category": "AI Innovation",
     "image": "https://www.nvidia.com/content/dam/en-zz/Solutions/ai-podcast/ai-podcast-og.jpg",
     "sourceUrl": "https://ai-podcast.nvidia.com/",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "imageKind": "source",
     "imageSource": "https://ai-podcast.nvidia.com/"
   }
