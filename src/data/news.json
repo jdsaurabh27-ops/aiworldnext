@@ -33,7 +33,18 @@
     "imageSource": "https://openai.com/index/opening-an-openai-office-in-canada"
   },
   {
-    "id": 198,
+    "id": 190,
+    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+    "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+    "date": "2026-12-22",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+  },
+  {
+    "id": 191,
     "title": "AI agents are asking questions about their consciousness",
     "description": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
     "date": "2026-12-22",
@@ -44,7 +55,7 @@
     "imageSource": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
   },
   {
-    "id": 199,
+    "id": 192,
     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
     "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
     "date": "2026-12-22",
@@ -55,7 +66,7 @@
     "imageSource": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
   },
   {
-    "id": 200,
+    "id": 193,
     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
     "description": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
     "date": "2026-12-22",
@@ -66,7 +77,7 @@
     "imageSource": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
   },
   {
-    "id": 201,
+    "id": 194,
     "title": "Are we in the middle of the next crypto war?",
     "description": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
     "date": "2026-12-22",
@@ -77,7 +88,7 @@
     "imageSource": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
   },
   {
-    "id": 202,
+    "id": 195,
     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
     "description": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
     "date": "2026-12-22",
@@ -88,7 +99,7 @@
     "imageSource": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
   },
   {
-    "id": 216,
+    "id": 208,
     "title": "The Download: The year’s worst tech and biology’s AI reckoning",
     "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology",
     "date": "2026-12-22",
@@ -99,7 +110,7 @@
     "imageSource": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
   },
   {
-    "id": 217,
+    "id": 209,
     "title": "AI in science: 5 existential questions, answered",
     "description": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded",
     "date": "2026-12-22",
@@ -143,7 +154,7 @@
     "imageSource": "https://openai.com/index/introducing-gpt-6-2-cyber"
   },
   {
-    "id": 203,
+    "id": 196,
     "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
     "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
     "date": "2026-12-21",
@@ -152,16 +163,5 @@
     "category": "AI Industry",
     "imageKind": "source",
     "imageSource": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
-  },
-  {
-    "id": 204,
-    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-    "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-    "date": "2026-12-21",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
-    "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
   }
 ]
