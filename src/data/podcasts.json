@@ -3,15 +3,15 @@
     "id": 1,
     "title": "Latent Space: The AI Engineer Podcast",
     "host": "Latent Space",
-    "description": "Latest episode: OpenAI Best Practices for Persistent Mode, Skydive and Dots. We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
-    "link": "https://latent.space/p/openai-agentic-modes/",
+    "description": "Latest episode: [AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines. December 23, 2026 — How three labs supervise the agents helping build their next models.",
+    "link": "https://latent.space/p/ainews-agent-oversight/",
     "category": "AI Engineering",
     "image": "https://latent.space/og/228169dfc525ba8bee689d238592e47e35d7483e76d4fa80a3175618a3719786.jpg",
     "sourceUrl": "https://www.latent.space/podcast",
     "checkedAt": "2026-12-24",
     "imageKind": "source",
     "imageSource": "https://www.latent.space/podcast",
-    "latestEpisode": "OpenAI Best Practices for Persistent Mode, Skydive and Dots"
+    "latestEpisode": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines"
   },
   {
     "id": 2,
