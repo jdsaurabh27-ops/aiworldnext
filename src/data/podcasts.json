@@ -3,15 +3,15 @@
     "id": 1,
     "title": "Latent Space: The AI Engineer Podcast",
     "host": "Latent Space",
-    "description": "Latest episode: [AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines. December 23, 2026 — How three labs supervise the agents helping build their next models.",
-    "link": "https://latent.space/p/ainews-agent-oversight/",
+    "description": "Latest episode: The Death of Human Code Review? — Greptile CEO Daksh Gupta. Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong.",
+    "link": "https://latent.space/p/greptile/",
     "category": "AI Engineering",
     "image": "https://latent.space/og/228169dfc525ba8bee689d238592e47e35d7483e76d4fa80a3175618a3719786.jpg",
     "sourceUrl": "https://www.latent.space/podcast",
     "checkedAt": "2026-12-24",
     "imageKind": "source",
     "imageSource": "https://www.latent.space/podcast",
-    "latestEpisode": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines"
+    "latestEpisode": "The Death of Human Code Review? — Greptile CEO Daksh Gupta"
   },
   {
     "id": 2,
