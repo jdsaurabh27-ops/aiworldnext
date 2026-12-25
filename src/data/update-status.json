@@ -14,8 +14,8 @@
       "entries": 15
     },
     "jobs": {
-      "status": "retained",
-      "reason": "HTTP Error 503: Backend.max_conn reached"
+      "status": "updated",
+      "entries": 100
     },
     "events": {
       "status": "updated",
@@ -48,8 +48,8 @@
     },
     "websites": {
       "status": "updated",
-      "checked": 4,
-      "retained": 6
+      "checked": 5,
+      "retained": 5
     },
     "resources": {
       "status": "updated",
