@@ -1,6 +1,17 @@
 [
   {
     "id": 190,
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+    "date": "2026-12-26",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+    "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+  },
+  {
+    "id": 191,
     "title": "2026 was the year AI pace-quitting became a thing",
     "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
     "date": "2026-12-25",
@@ -11,7 +22,7 @@
     "imageSource": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
   },
   {
-    "id": 191,
+    "id": 192,
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
     "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
     "date": "2026-12-24",
@@ -22,7 +33,7 @@
     "imageSource": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
   },
   {
-    "id": 192,
+    "id": 193,
     "title": "Why tech made us feel insane this year",
     "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
     "date": "2026-12-24",
@@ -33,7 +44,7 @@
     "imageSource": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
   },
   {
-    "id": 193,
+    "id": 194,
     "title": "Popular to-do app Things now works with ChatGPT and Claude",
     "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
     "date": "2026-12-24",
@@ -77,7 +88,7 @@
     "imageSource": "https://openai.com/index/surprising-agent-behavior-in-eim1"
   },
   {
-    "id": 194,
+    "id": 195,
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
     "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
     "date": "2026-12-23",
@@ -88,7 +99,7 @@
     "imageSource": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
   },
   {
-    "id": 195,
+    "id": 196,
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
     "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier",
     "date": "2026-12-23",
@@ -99,7 +110,7 @@
     "imageSource": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
   },
   {
-    "id": 196,
+    "id": 197,
     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
     "description": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
     "date": "2026-12-23",
@@ -110,7 +121,7 @@
     "imageSource": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
   },
   {
-    "id": 197,
+    "id": 198,
     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
     "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
     "date": "2026-12-23",
@@ -152,16 +163,5 @@
     "category": "AI News",
     "imageKind": "source",
     "imageSource": "https://openai.com/index/openai-safety-cases-update"
-  },
-  {
-    "id": 5,
-    "title": "Opening an OpenAI Office in Canada",
-    "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-    "date": "2026-12-22",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
-    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "category": "AI News",
-    "imageKind": "source",
-    "imageSource": "https://openai.com/index/opening-an-openai-office-in-canada"
   }
 ]

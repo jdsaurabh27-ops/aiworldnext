@@ -1,5 +1,31 @@
 [
   {
+    "id": 950,
+    "title": "JMP-Generative AI & Agent Innovation Product Manager",
+    "description": "JMP-Generative AI & Agent Innovation Product Manager at Bosch Group. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000169002539",
+    "company": "Bosch Group",
+    "location": "Su Zhou Shi, Jiang Su Sheng, China",
+    "salary": "Not specified",
+    "date": "2026-12-26",
+    "category": "AI Engineering",
+    "imageKind": "placeholder"
+  },
+  {
+    "id": 951,
+    "title": "JMP-AI Engineer",
+    "description": "JMP-AI Engineer at Bosch Group. Open the official application link to review the requirements.",
+    "image": "/brand/categories/jobs.svg",
+    "link": "https://jobs.smartrecruiters.com/BoschGroup/744000169001559",
+    "company": "Bosch Group",
+    "location": "wuxi, China",
+    "salary": "Not specified",
+    "date": "2026-12-26",
+    "category": "AI Engineering",
+    "imageKind": "placeholder"
+  },
+  {
     "id": 678,
     "title": "(Senior) Compliance Data Scientist",
     "description": "(Senior) Compliance Data Scientist at OKX. Open the official application link to review the requirements.",
@@ -13,7 +39,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 950,
+    "id": 952,
     "title": "Principal Data Scientist, Ranking (Vendor)",
     "description": "Principal Data Scientist, Ranking (Vendor) at Delivery Hero. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -351,7 +377,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 951,
+    "id": 953,
     "title": "Sr. Data Scientist (AI/ML) - Marketplace",
     "description": "Sr. Data Scientist (AI/ML) - Marketplace at Delivery Hero. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -364,7 +390,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 952,
+    "id": 954,
     "title": "Sr. Data Scientist (AI/ML) - Personalisation",
     "description": "Sr. Data Scientist (AI/ML) - Personalisation at Delivery Hero. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -377,7 +403,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 953,
+    "id": 955,
     "title": "Data Scientist",
     "description": "Data Scientist at Delivery Hero. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -663,7 +689,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 954,
+    "id": 956,
     "title": "Data Scientist",
     "description": "Data Scientist at Delivery Hero. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -793,7 +819,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 966,
+    "id": 968,
     "title": "Data Scientist (m/f/d) - Fixed-term Cover (12 Months)",
     "description": "Data Scientist (m/f/d) - Fixed-term Cover (12 Months) at Clark. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -1105,7 +1131,7 @@
     "imageKind": "placeholder"
   },
   {
-    "id": 955,
+    "id": 957,
     "title": "Senior Data Scientist, Retrieval & Query Understanding - (Search Intelligence, Consumer)",
     "description": "Senior Data Scientist, Retrieval & Query Understanding - (Search Intelligence, Consumer) at Delivery Hero. Open the official application link to review the requirements.",
     "image": "/brand/categories/jobs.svg",
@@ -1271,32 +1297,6 @@
     "salary": "Not specified",
     "date": "2026-12-11",
     "category": "AI Engineering",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 947,
-    "title": "Dual Enrollment Support Specialist",
-    "description": "Dual Enrollment Support Specialist at The Wonderful Company. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166550229",
-    "company": "The Wonderful Company",
-    "location": "Lost Hills, CA, United States",
-    "salary": "Not specified",
-    "date": "2026-12-11",
-    "category": "AI Engineering",
-    "imageKind": "placeholder"
-  },
-  {
-    "id": 120,
-    "title": "Staff Machine Learning Engineer (Credit International ML)",
-    "description": "Staff Machine Learning Engineer (Credit International ML) at Affirm. Open the official application link to review the requirements.",
-    "image": "/brand/categories/jobs.svg",
-    "link": "https://job-boards.greenhouse.io/affirm/jobs/8231491003",
-    "company": "Affirm",
-    "location": "Remote UK",
-    "salary": "Not specified",
-    "date": "2026-12-10",
-    "category": "Machine Learning & Data Science",
     "imageKind": "placeholder"
   }
 ]
