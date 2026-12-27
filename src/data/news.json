@@ -1,6 +1,28 @@
 [
   {
     "id": 190,
+    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+    "date": "2026-12-27",
+    "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+    "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+  },
+  {
+    "id": 191,
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+    "date": "2026-12-27",
+    "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+    "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "category": "AI Industry",
+    "imageKind": "source",
+    "imageSource": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+  },
+  {
+    "id": 192,
     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
     "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
     "date": "2026-12-26",
@@ -11,7 +33,7 @@
     "imageSource": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
   },
   {
-    "id": 191,
+    "id": 193,
     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
     "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
     "date": "2026-12-26",
@@ -22,7 +44,7 @@
     "imageSource": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
   },
   {
-    "id": 192,
+    "id": 194,
     "title": "2026 was the year AI pace-quitting became a thing",
     "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
     "date": "2026-12-25",
@@ -33,7 +55,7 @@
     "imageSource": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
   },
   {
-    "id": 193,
+    "id": 195,
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
     "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
     "date": "2026-12-24",
@@ -44,7 +66,7 @@
     "imageSource": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
   },
   {
-    "id": 194,
+    "id": 196,
     "title": "Why tech made us feel insane this year",
     "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
     "date": "2026-12-24",
@@ -55,7 +77,7 @@
     "imageSource": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
   },
   {
-    "id": 195,
+    "id": 197,
     "title": "Popular to-do app Things now works with ChatGPT and Claude",
     "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
     "date": "2026-12-24",
@@ -99,7 +121,7 @@
     "imageSource": "https://openai.com/index/surprising-agent-behavior-in-eim1"
   },
   {
-    "id": 196,
+    "id": 198,
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
     "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
     "date": "2026-12-23",
@@ -110,7 +132,7 @@
     "imageSource": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
   },
   {
-    "id": 197,
+    "id": 199,
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
     "description": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier",
     "date": "2026-12-23",
@@ -121,7 +143,7 @@
     "imageSource": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
   },
   {
-    "id": 198,
+    "id": 200,
     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
     "description": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
     "date": "2026-12-23",
@@ -132,7 +154,7 @@
     "imageSource": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
   },
   {
-    "id": 199,
+    "id": 201,
     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
     "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
     "date": "2026-12-23",
@@ -141,27 +163,5 @@
     "category": "AI Industry",
     "imageKind": "source",
     "imageSource": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-  },
-  {
-    "id": 211,
-    "title": "The Download: Science’s existential AI crisis and the right to know",
-    "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has",
-    "date": "2026-12-23",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AI-2-_Spot-2a-thumb.jpg?resize=1200,600",
-    "link": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-    "category": "AI Research",
-    "imageKind": "source",
-    "imageSource": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
-  },
-  {
-    "id": 3,
-    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-    "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-    "date": "2026-12-22",
-    "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
-    "link": "https://openai.com/index/chatgpt-financial-services-updates",
-    "category": "AI News",
-    "imageKind": "source",
-    "imageSource": "https://openai.com/index/chatgpt-financial-services-updates"
   }
 ]
