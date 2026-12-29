@@ -1,5 +1,16 @@
 [
   {
+    "id": 204,
+    "title": "Four predictions for cybersecurity in 2027",
+    "description": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week",
+    "date": "2026-12-29",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=1200,600",
+    "link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "category": "AI Research",
+    "imageKind": "source",
+    "imageSource": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+  },
+  {
     "id": 185,
     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
     "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
@@ -121,7 +132,7 @@
     "imageSource": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
   },
   {
-    "id": 204,
+    "id": 205,
     "title": "AI is giving people an extreme case of future shock",
     "description": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software",
     "date": "2026-12-24",
@@ -152,16 +163,5 @@
     "category": "AI News",
     "imageKind": "source",
     "imageSource": "https://openai.com/index/surprising-agent-behavior-in-eim1"
-  },
-  {
-    "id": 196,
-    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-    "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-    "date": "2026-12-23",
-    "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
-    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-    "category": "AI Industry",
-    "imageKind": "source",
-    "imageSource": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
   }
 ]
