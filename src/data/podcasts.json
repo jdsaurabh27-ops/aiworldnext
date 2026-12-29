@@ -3,15 +3,15 @@
     "id": 1,
     "title": "Latent Space: The AI Engineer Podcast",
     "host": "Latent Space",
-    "description": "Latest episode: Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO. Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment.",
-    "link": "https://latent.space/p/goodfire-2/",
+    "description": "Latest episode: AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds. In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+    "link": "https://latent.space/p/ai-media-2026/",
     "category": "AI Engineering",
     "image": "https://latent.space/og/228169dfc525ba8bee689d238592e47e35d7483e76d4fa80a3175618a3719786.jpg",
     "sourceUrl": "https://www.latent.space/podcast",
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "imageKind": "source",
     "imageSource": "https://www.latent.space/podcast",
-    "latestEpisode": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO"
+    "latestEpisode": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds"
   },
   {
     "id": 2,
@@ -33,7 +33,7 @@
     "category": "Applied AI",
     "image": "https://practicalai.show/brand/social-card.png",
     "sourceUrl": "https://practicalai.show/",
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "imageKind": "source",
     "logoIcon": "https://www.google.com/s2/favicons?domain=practicalai.show&sz=128",
     "imageSource": "https://practicalai.show/"
@@ -47,7 +47,7 @@
     "category": "AI Innovation",
     "image": "https://www.nvidia.com/content/dam/en-zz/Solutions/ai-podcast/ai-podcast-og.jpg",
     "sourceUrl": "https://ai-podcast.nvidia.com/",
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "imageKind": "source",
     "imageSource": "https://ai-podcast.nvidia.com/"
   }
