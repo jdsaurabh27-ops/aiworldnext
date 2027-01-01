@@ -3,15 +3,15 @@
     "id": 1,
     "title": "Latent Space: The AI Engineer Podcast",
     "host": "Latent Space",
-    "description": "Latest episode: [AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open. December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
-    "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+    "description": "Latest episode: Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review). I spent a year tweeting about JavaScript, TypeScript and React. Crickets.",
+    "link": "https://latent.space/p/2026-recap/",
     "category": "AI Engineering",
     "image": "https://latent.space/og/228169dfc525ba8bee689d238592e47e35d7483e76d4fa80a3175618a3719786.jpg",
     "sourceUrl": "https://www.latent.space/podcast",
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-01",
     "imageKind": "source",
     "imageSource": "https://www.latent.space/podcast",
-    "latestEpisode": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open"
+    "latestEpisode": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)"
   },
   {
     "id": 2,
@@ -33,7 +33,7 @@
     "category": "Applied AI",
     "image": "https://practicalai.show/brand/social-card.png",
     "sourceUrl": "https://practicalai.show/",
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-01",
     "imageKind": "source",
     "logoIcon": "https://www.google.com/s2/favicons?domain=practicalai.show&sz=128",
     "imageSource": "https://practicalai.show/"
@@ -47,7 +47,7 @@
     "category": "AI Innovation",
     "image": "https://www.nvidia.com/content/dam/en-zz/Solutions/ai-podcast/ai-podcast-og.jpg",
     "sourceUrl": "https://ai-podcast.nvidia.com/",
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-01",
     "imageKind": "source",
     "imageSource": "https://ai-podcast.nvidia.com/"
   }
